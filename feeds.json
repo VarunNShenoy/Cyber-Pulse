@@ -1,5 +1,29 @@
 [
     {
+        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+        "source": "BleepingComputer",
+        "published": "2026-11-29T15:16:42+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 19).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'suffers breach' (+10); Title: 'exposing 3.7 million customer records' (+5); Summary: 'data breach' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+        "source": "BleepingComputer",
+        "published": "2026-11-29T14:20:29+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+        "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "College Board confirms data breach after unauthorized password changes",
         "source": "BleepingComputer",
         "published": "2026-11-28T17:45:59+00:00",
