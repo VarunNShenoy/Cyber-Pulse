@@ -1,5 +1,17 @@
 [
     {
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "source": "BleepingComputer",
+        "published": "2026-11-28T17:45:59+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Threat Actors (1) by 9 points.\nKey evidence: Title: 'confirms data breach' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
         "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
         "source": "BleepingComputer",
         "published": "2026-11-28T15:32:49+00:00",
@@ -4484,30 +4496,6 @@
             "AI/LLM",
             "Credential Theft"
         ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619 (Updated November 19)",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-10-29T18:00:34+00:00",
-        "url": "https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/",
-        "summary": "CVE-2026-109618 and CVE-2026-109619 are Critical vulnerabilities in PHP, a scripting language used globally for web servers and CMS systems. The post Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619 (Updated November 19) appeared first on Unit 42 .",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'CVE-2026-109618' (+10); Title: 'Vulnerabilities' (+5)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "A quiet week in infosec <.<",
-        "source": "Cisco Talos",
-        "published": "2026-10-29T18:00:00+00:00",
-        "url": "https://blog.talosintelligence.com/a-quiet-week-in-infosec/",
-        "summary": "In this edition of the Threat Source newsletter, William explores how PHP has taken over the conversation, Node.js has joined in, but underneath it all, there are still good people doing good work.",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
         "confidence": "Low"
     }
 ]
