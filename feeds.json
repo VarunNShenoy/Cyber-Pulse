@@ -1,5 +1,87 @@
 [
     {
+        "title": "Com group leader gets 14.5 years for blackmailing young girls",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T11:24:10+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+        "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 4).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+        "source": "The Hacker News",
+        "published": "2026-11-30T10:43:14+00:00",
+        "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+        "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 4).\nTopics detected: Supply Chain, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain",
+            "RCE"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "RuneScape dev discloses breach, warns players to change passwords",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T10:10:14+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+        "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses breach' (+10); Summary: 'attackers stole their data after breaching' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "easyDNS data breach exposes customer personal info, AWS keys",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T08:53:56+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+        "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'breach exposes' (+10); Summary: 'personal information' (+1)\nTopics detected: Cloud",
+        "secondary_categories": [],
+        "tags": [
+            "Cloud"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+        "source": "The Hacker News",
+        "published": "2026-11-30T08:51:11+00:00",
+        "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: AI/LLM, Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+        "source": "The Hacker News",
+        "published": "2026-11-30T05:46:07+00:00",
+        "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+        "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 8).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-124286' (+4); Summary: 'security flaw' (+1); Summary: 'exploit' (+1); Summary: 'vulnerability' (+1)\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
+        ],
+        "confidence": "Medium"
+    },
+    {
         "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
         "source": "BleepingComputer",
         "published": "2026-11-29T15:16:42+00:00",
@@ -4504,21 +4586,6 @@
         "secondary_categories": [],
         "tags": [
             "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
-        "source": "Cisco Talos",
-        "published": "2026-10-31T12:00:00+00:00",
-        "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
-        "summary": "The self-deleting VOLTA infostealer steals credentials, sessions, and cryptocurrency wallets. Then, it uses LLMs to profile victims and rank their most valuable assets.",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'infostealer' (+5)\nTopics detected: AI/LLM, Credential Theft",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "Credential Theft"
         ],
         "confidence": "Low"
     }
