@@ -4,11 +4,11 @@
 
 It provides a centralized view of cybersecurity developments, including vulnerabilities, ransomware, malware, data breaches, threat actors, and security updates.
 
-<p align="center">
+<h2 align="center">
   <a href="https://varunnshenoy.github.io/Cyber-Pulse/">
-    <strong>🌐 Open Live Dashboard</strong>
+    🌐 Open Live Dashboard
   </a>
-</p>
+</h2>
 
 <p align="center">
   <img src="Images/SS_Dashboard.png" alt="Cyber Pulse Dashboard Screenshot" width="100%">
