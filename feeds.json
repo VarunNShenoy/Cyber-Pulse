@@ -1,5 +1,208 @@
 [
     {
+        "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+        "source": "The Hacker News",
+        "published": "2026-12-01T02:29:47+00:00",
+        "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+        "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T23:16:29+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+        "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-11-30T22:00:04+00:00",
+        "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+        "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 4).\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Turnitin confirms student data exposed in education platform breach",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T21:26:26+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+        "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 6).\nWhy: keywords in the headline; it leads Threat Actors (1) by 5 points.\nKey evidence: Title: 'data exposed' (+5); Summary: 'unauthorized access' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T20:18:59+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+        "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 12).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'data breach' (+10); Summary: 'personal information' (+1); Summary: 'exposed in a data' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+        "source": "The Hacker News",
+        "published": "2026-11-30T17:53:41+00:00",
+        "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+        "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+        "source": "The Hacker News",
+        "published": "2026-11-30T16:38:52+00:00",
+        "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+        "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Botnet' (+5)\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T16:20:14+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 9).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploit' (+5); Summary: 'CVE-2026-125812' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "source": "The Hacker News",
+        "published": "2026-11-30T16:02:56+00:00",
+        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Breach Exposes' (+10)\nTopics detected: Cloud",
+        "secondary_categories": [],
+        "tags": [
+            "Cloud"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+        "source": "The Hacker News",
+        "published": "2026-11-30T15:16:38+00:00",
+        "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+        "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; it leads Vulnerabilities (5) by 0 points.\nKey evidence: Title: 'Backdoor' (+5)\nAlso relevant: Vulnerabilities (5)\nTopics detected: Mobile",
+        "secondary_categories": [
+            "Vulnerabilities"
+        ],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "AI agents can cut security corners—and you wouldn’t even notice",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T15:01:11+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+        "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T13:08:08+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+        "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+        "source": "BleepingComputer",
+        "published": "2026-11-30T12:39:54+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 1).\nTopics detected: AI/LLM, Credential Theft",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Credential Theft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+        "source": "The Hacker News",
+        "published": "2026-11-30T12:23:02+00:00",
+        "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+        "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+        "source": "The Hacker News",
+        "published": "2026-11-30T12:04:14+00:00",
+        "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+        "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'China-based' (+4); Summary: 'threat actors' (+1)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "Com group leader gets 14.5 years for blackmailing young girls",
         "source": "BleepingComputer",
         "published": "2026-11-30T11:24:10+00:00",
@@ -494,7 +697,7 @@
         "source": "The Hacker News",
         "published": "2026-11-26T07:02:34+00:00",
         "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-        "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
+        "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
         "category": "Vulnerabilities",
         "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-136716' (+4); Summary: 'security flaw' (+1); Summary: 'exploited' (+1)",
         "secondary_categories": [],
