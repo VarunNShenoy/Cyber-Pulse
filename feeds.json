@@ -1,5 +1,294 @@
 [
     {
+        "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+        "source": "The Hacker News",
+        "published": "2026-12-03T05:44:47+00:00",
+        "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+        "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Iran-Linked' (+10)\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Perspectives on the Cryptographic Threat Horizon",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-02T23:00:38+00:00",
+        "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+        "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T22:32:39+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+        "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 15).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'data breach' (+10); Summary: 'breach that exposed' (+4); Summary: 'personal information' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T21:06:22+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+        "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Cloud",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Cloud"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "New TZRat Android malware silently livestreams victims’ screens",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T20:57:23+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+        "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Medium confidence, score 9).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'malware' (+5); Summary: 'remote access trojan' (+4)\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T19:30:57+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+        "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'breach ISP’s Linux servers, steal' (+10)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Foxconn confirms security breach after hackers demand $15 million",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T19:28:48+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+        "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Threat Actors (1) by 9 points.\nKey evidence: Title: 'confirms security breach' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T17:18:56+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+        "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "pCloud confirms hackers accessed encrypted password vaults",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T16:06:23+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+        "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+        "source": "The Hacker News",
+        "published": "2026-12-02T15:30:43+00:00",
+        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (High confidence, score 11).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (1) by 10 points.\nKey evidence: Title: 'Fixes Android Video Decoder and IMS Flaws' (+10); Summary: 'security patch' (+1)\nTopics detected: Mobile, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Lawmakers Probe Data Security at ID Verification Firms",
+        "source": "Krebs on Security",
+        "published": "2026-12-02T15:17:48+00:00",
+        "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+        "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-02T15:00:42+00:00",
+        "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+        "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Ransomware with 1).\nTopics detected: AI/LLM, Mobile, Critical Infrastructure, Microsoft, Credential Theft, DDoS",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Mobile",
+            "Critical Infrastructure",
+            "Microsoft",
+            "Credential Theft",
+            "DDoS"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+        "source": "The Hacker News",
+        "published": "2026-12-02T14:57:04+00:00",
+        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+        "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 13).\nWhy: keywords in the headline; it leads Security Updates (10) by 3 points.\nKey evidence: Title: 'Patches' (+5); Summary: 'CVE-2026-137285' (+4); Summary: 'exploited' (+1); Summary: 'vulnerabilities' (+1)\nAlso relevant: Security Updates (10)",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+        "source": "The Hacker News",
+        "published": "2026-12-02T13:30:23+00:00",
+        "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+        "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 19).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'security vulnerabilities' (+4); Summary: 'remote code execution' (+4); Summary: 'CVE-2026-124827' (+4)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T13:05:42+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+        "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Malware with 1).\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "HPE warns of hardcoded credentials in Networking COP platform",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T11:31:04+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+        "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 2).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+        "source": "The Hacker News",
+        "published": "2026-12-02T11:30:00+00:00",
+        "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+        "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "FBI warns of scammers impersonating European venture capitalists",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T10:16:28+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+        "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+        "source": "The Hacker News",
+        "published": "2026-12-02T09:26:17+00:00",
+        "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+        "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Google upgrades Android security and scam protection features",
+        "source": "BleepingComputer",
+        "published": "2026-12-02T08:54:02+00:00",
+        "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+        "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Mobile, Phishing",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile",
+            "Phishing"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+        "source": "The Hacker News",
+        "published": "2026-12-02T06:22:12+00:00",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+        "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
         "source": "Palo Alto Unit 42",
         "published": "2026-12-01T23:00:43+00:00",
@@ -28,11 +317,11 @@
         "confidence": "Low"
     },
     {
-        "title": "Black October and This Moment in Cybersecurity",
+        "title": "A Tipping Point: Incident Response and  This Moment in Cybersecurity",
         "source": "Palo Alto Unit 42",
         "published": "2026-12-01T21:45:59+00:00",
         "url": "https://unit42.paloaltonetworks.com/black-october/",
-        "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Black October and This Moment in Cybersecurity appeared first on Unit 42 .",
+        "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post A Tipping Point: Incident Response and This Moment in Cybersecurity appeared first on Unit 42 .",
         "category": "Other",
         "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
         "secondary_categories": [],
@@ -5245,35 +5534,6 @@
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
         "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-        "source": "Krebs on Security",
-        "published": "2026-11-03T02:24:31+00:00",
-        "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-        "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Botnet' (+5); Summary: 'malicious software' (+1)\nTopics detected: Mobile, Critical Infrastructure",
-        "secondary_categories": [],
-        "tags": [
-            "Mobile",
-            "Critical Infrastructure"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Unit 42 Threat Intelligence Highlights - Nov. 2, 2026",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-11-02T23:00:45+00:00",
-        "url": "https://unit42.paloaltonetworks.com/u42-threat-intelligence-highlights-oct-2026/",
-        "summary": "Unit 42 details recent threat intelligence, highlighting cyberespionage, financial extortion, and the rapid adoption of AI across offensive workflows. The post Unit 42 Threat Intelligence Highlights - Nov. 2, 2026 appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
         "confidence": "Low"
     }
 ]
