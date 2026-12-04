@@ -1,5 +1,71 @@
 [
     {
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "source": "BleepingComputer",
+        "published": "2026-12-04T21:56:42+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; it leads Threat Actors (1) by 5 points.\nKey evidence: Title: 'malware' (+5); Summary: 'backdoor' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "source": "BleepingComputer",
+        "published": "2026-12-04T19:18:19+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploited' (+5); Summary: 'CVE-2026-136858' (+4); Summary: 'critical vulnerability' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+        "source": "BleepingComputer",
+        "published": "2026-12-04T18:09:49+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+        "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Browser",
+        "secondary_categories": [],
+        "tags": [
+            "Browser"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+        "source": "The Hacker News",
+        "published": "2026-12-04T16:16:11+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+        "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Backdoor' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+        "source": "BleepingComputer",
+        "published": "2026-12-04T15:00:10+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+        "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
         "source": "BleepingComputer",
         "published": "2026-12-04T14:15:23+00:00",
