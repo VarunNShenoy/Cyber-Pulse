@@ -1,5 +1,126 @@
 [
     {
+        "title": "Mixpanel discloses new security breach impacting customers",
+        "source": "BleepingComputer",
+        "published": "2026-12-05T20:33:30+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Medium confidence, score 11).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (4) by 7 points.\nKey evidence: Title: 'discloses new security breach' (+10); Summary: 'unauthorized access' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+        "source": "BleepingComputer",
+        "published": "2026-12-05T19:29:11+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+        "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+        "source": "The Hacker News",
+        "published": "2026-12-05T18:12:30+00:00",
+        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+        "source": "The Hacker News",
+        "published": "2026-12-05T17:28:53+00:00",
+        "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+        "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 1).\nTopics detected: AI/LLM, Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Critical Infrastructure"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "GL.iNet admits using reverse shells on routers during breach response",
+        "source": "BleepingComputer",
+        "published": "2026-12-05T15:05:15+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+        "source": "BleepingComputer",
+        "published": "2026-12-05T14:10:19+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+        "summary": "[...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+        "source": "The Hacker News",
+        "published": "2026-12-05T11:17:01+00:00",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+        "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Browser",
+        "secondary_categories": [],
+        "tags": [
+            "Browser"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "The State of Cybersecurity in the Age of AI",
+        "source": "The Hacker News",
+        "published": "2026-12-05T11:16:48+00:00",
+        "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+        "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 2).\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "source": "The Hacker News",
+        "published": "2026-12-05T11:04:59+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: keywords in the headline; it leads Security Updates (4) by 13 points.\nKey evidence: Title: 'Exploit' (+5); Title: 'Vulnerabilities' (+5); Summary: 'CVE-2026-58072' (+4); Summary: 'patched' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
         "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
         "source": "The Hacker News",
         "published": "2026-12-05T05:55:22+00:00",
@@ -176,20 +297,6 @@
         "secondary_categories": [],
         "tags": [],
         "confidence": "Medium"
-    },
-    {
-        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-        "source": "The Hacker News",
-        "published": "2026-12-04T09:56:39+00:00",
-        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-        "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Browser",
-        "secondary_categories": [],
-        "tags": [
-            "Browser"
-        ],
-        "confidence": "Low"
     },
     {
         "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -6333,18 +6440,6 @@
         "published": "2026-11-06T21:15:09+00:00",
         "url": "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/",
         "summary": "Unit 42 examines recent cyberattacks targeting European refrigeration systems and outlines defense and mitigation strategies. The post Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Bring a tent, I've got the coffee: Lessons from it-sa",
-        "source": "Cisco Talos",
-        "published": "2026-11-05T19:00:00+00:00",
-        "url": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/",
-        "summary": "Thorsten may have had to camp out in Nuremberg to attend it-sa, but the real story is the initiative to add a formal IT Security apprenticeship program in Germany for the thousands of young hackers ready to join our side.",
         "category": "Other",
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
