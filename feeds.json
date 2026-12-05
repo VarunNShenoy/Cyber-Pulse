@@ -1,5 +1,34 @@
 [
     {
+        "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+        "source": "The Hacker News",
+        "published": "2026-12-05T05:55:22+00:00",
+        "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+        "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Spyware' (+5)\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+        "source": "The Hacker News",
+        "published": "2026-12-05T05:51:09+00:00",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 8).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-80325' (+4); Summary: 'Exploited' (+1); Summary: 'Vulnerabilities' (+1); Summary: 'patch' (+1)\nTopics detected: Cloud, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Cloud",
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
         "title": "G.SKILL website hacked to distribute malware in software downloads",
         "source": "BleepingComputer",
         "published": "2026-12-04T21:56:42+00:00",
@@ -6316,18 +6345,6 @@
         "published": "2026-11-05T19:00:00+00:00",
         "url": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/",
         "summary": "Thorsten may have had to camp out in Nuremberg to attend it-sa, but the real story is the initiative to add a formal IT Security apprenticeship program in Germany for the thousands of young hackers ready to join our side.",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Want to Rent an Internet Address at the White House?",
-        "source": "Krebs on Security",
-        "published": "2026-11-05T04:36:17+00:00",
-        "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-        "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
         "category": "Other",
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
