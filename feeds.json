@@ -1,5 +1,33 @@
 [
     {
+        "title": "FBI urges automated defenses against AI-powered cyberattacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-06T17:23:14+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Monash IVF data breach exposes fertility, patient data",
+        "source": "BleepingComputer",
+        "published": "2026-12-06T15:13:25+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 16).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'data breach' (+10); Title: 'exposes fertility, patient data' (+5); Summary: 'hackers breached' (+1)\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "Mixpanel discloses new security breach impacting customers",
         "source": "BleepingComputer",
         "published": "2026-12-05T20:33:30+00:00",
