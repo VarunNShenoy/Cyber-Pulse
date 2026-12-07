@@ -1,5 +1,93 @@
 [
     {
+        "title": "NRG Energy discloses data breach exposing customer information",
+        "source": "BleepingComputer",
+        "published": "2026-12-07T11:18:27+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+        "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 16).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses data breach' (+10); Title: 'customer information' (+5); Summary: 'personal information' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+        "source": "BleepingComputer",
+        "published": "2026-12-07T09:34:17+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 14).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploited' (+5); Title: 'vulnerability' (+5); Summary: 'CVE-2026-139934' (+4)\nTopics detected: Cloud, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Cloud",
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-07T08:30:41+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+        "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'zero-day' (+5); Title: 'exploited' (+5)\nTopics detected: Microsoft, Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "Zero-Day"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+        "source": "The Hacker News",
+        "published": "2026-12-07T08:28:10+00:00",
+        "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+        "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (High confidence, score 12).\nWhy: a specific phrase in the headline; it leads Malware (5) by 7 points.\nKey evidence: Title: 'Espionage Campaigns' (+10); Summary: 'cyber espionage' (+1); Summary: 'threat actor' (+1)\nAlso relevant: Malware (5)\nTopics detected: Critical Infrastructure, Phishing",
+        "secondary_categories": [
+            "Malware"
+        ],
+        "tags": [
+            "Critical Infrastructure",
+            "Phishing"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "source": "The Hacker News",
+        "published": "2026-12-07T06:16:21+00:00",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 23).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'CVE-2026-145693' (+10); Title: 'Zero-Day' (+5); Title: 'Patch' (+5); Summary: 'exploiting' (+1)\nTopics detected: Microsoft, Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "Zero-Day"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "source": "The Hacker News",
+        "published": "2026-12-07T05:42:14+00:00",
+        "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Title: 'Patch' (+5); Summary: 'CVE-2026-129817' (+4); Summary: 'improper authentication' (+4)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
         "source": "BleepingComputer",
         "published": "2026-12-06T21:27:55+00:00",
