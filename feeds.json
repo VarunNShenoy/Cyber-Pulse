@@ -1,5 +1,76 @@
 [
     {
+        "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T19:55:16+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+        "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (Medium confidence, score 10).\nWhy: keywords in the headline; it leads Vulnerabilities (6) by 4 points.\nKey evidence: Title: 'security update' (+5); Summary: 'fixes and a few bug' (+4); Summary: 'Patch Tuesday' (+1)\nAlso relevant: Vulnerabilities (6)\nTopics detected: Microsoft",
+        "secondary_categories": [
+            "Vulnerabilities"
+        ],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Texas Workforce Commission down for days amid account hijack reports",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T19:34:56+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+        "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T19:03:53+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+        "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (High confidence, score 15).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (7) by 8 points.\nKey evidence: Title: 'fixes 1,541 flaws' (+10); Title: 'Patch Tuesday' (+5)\nAlso relevant: Vulnerabilities (7)\nTopics detected: Microsoft, Zero-Day",
+        "secondary_categories": [
+            "Vulnerabilities"
+        ],
+        "tags": [
+            "Microsoft",
+            "Zero-Day"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "New macOS malware hides remote access behind virtual display",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T18:55:03+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+        "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'malware' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T18:41:02+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+        "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; it leads Security Updates (1) by 4 points.\nKey evidence: Summary: 'security vulnerabilities' (+4); Summary: 'Patch' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "Nestlé investigates cyberattack claimed by two hacking groups",
         "source": "BleepingComputer",
         "published": "2026-12-08T16:41:24+00:00",
@@ -9,6 +80,20 @@
         "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).",
         "secondary_categories": [],
         "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+        "source": "The Hacker News",
+        "published": "2026-12-08T16:41:03+00:00",
+        "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+        "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
         "confidence": "Low"
     },
     {
@@ -24,6 +109,33 @@
             "Zero-Day"
         ],
         "confidence": "Medium"
+    },
+    {
+        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+        "source": "The Hacker News",
+        "published": "2026-12-08T13:31:48+00:00",
+        "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+        "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 1).\nTopics detected: Cobalt Strike, AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "Cobalt Strike",
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+        "source": "The Hacker News",
+        "published": "2026-12-08T12:50:20+00:00",
+        "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+        "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
     },
     {
         "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
