@@ -1,5 +1,164 @@
 [
     {
+        "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T16:41:24+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+        "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T15:01:11+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+        "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Patch' (+5); Title: 'Zero-Day' (+5)\nTopics detected: Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "Zero-Day"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+        "source": "The Hacker News",
+        "published": "2026-12-08T11:39:46+00:00",
+        "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+        "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T11:35:20+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploited' (+5)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+        "source": "The Hacker News",
+        "published": "2026-12-08T11:20:18+00:00",
+        "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-143532' (+4); Summary: 'flaw in the Linux kernel allows an unprivileged local user to take ' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+        "source": "The Hacker News",
+        "published": "2026-12-08T10:49:13+00:00",
+        "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+        "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Australia Post discloses data breach affecting 5 million customers",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T09:57:06+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+        "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 14).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses data breach' (+10); Summary: 'breach after attackers stole' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+        "source": "The Hacker News",
+        "published": "2026-12-08T08:48:17+00:00",
+        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Woolworths shuts down website, online shopping after new breach",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T08:38:40+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+        "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+        "source": "The Hacker News",
+        "published": "2026-12-08T07:44:42+00:00",
+        "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+        "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T07:36:09+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+        "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Cobalt Strike, AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "Cobalt Strike",
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "source": "The Hacker News",
+        "published": "2026-12-08T06:10:57+00:00",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 13).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploiting' (+5); Summary: 'CVE-2026-145693' (+4); Summary: 'security flaw' (+1); Summary: 'Vulnerabilities' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "AARP takes systems offline over AI-related security concerns",
         "source": "BleepingComputer",
         "published": "2026-12-08T01:25:53+00:00",
