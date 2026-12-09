@@ -1,5 +1,325 @@
 [
     {
+        "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T15:01:11+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+        "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Phishing",
+        "secondary_categories": [],
+        "tags": [
+            "Phishing"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+        "source": "The Hacker News",
+        "published": "2026-12-09T12:40:00+00:00",
+        "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+        "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 2).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T11:56:28+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+        "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (High confidence, score 11).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (1) by 10 points.\nKey evidence: Title: 'issues caused by Windows updates' (+10); Summary: 'Patch Tuesday' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+        "source": "The Hacker News",
+        "published": "2026-12-09T11:30:00+00:00",
+        "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+        "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "source": "The Hacker News",
+        "published": "2026-12-09T11:26:24+00:00",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 12).\nWhy: specific phrases in the summary only; it leads Security Updates (4) by 8 points.\nKey evidence: Summary: 'CVE-2026-142748' (+4); Summary: 'remote code execution' (+4); Summary: 'patched' (+1); Summary: 'security flaw' (+1)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+        "source": "The Hacker News",
+        "published": "2026-12-09T11:07:42+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+        "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 1).\nTopics detected: Supply Chain",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T11:00:00+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+        "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+        "category": "Ransomware",
+        "category_reason": "Classified as Ransomware (Medium confidence, score 9).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'ransomware' (+5); Summary: 'ransomware group' (+4)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T10:50:25+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+        "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 13).\nWhy: a specific phrase in the headline; it leads Security Updates (4) by 9 points.\nKey evidence: Title: 'remote code execution' (+10); Summary: 'patched' (+1); Summary: 'flaw in its IT Service Management (ITSM) platforms that can be ' (+1); Summary: 'exploited' (+1)\nTopics detected: Network Edge, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Microsoft fixes boot issues caused by recent Windows updates",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T09:44:22+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+        "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T09:00:37+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+        "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-142748' (+4); Summary: 'critical vulnerability' (+1); Summary: 'exploited' (+1)\nTopics detected: Network Edge, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge",
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T08:25:38+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+        "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (Medium confidence, score 10).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (6) by 4 points.\nKey evidence: Title: 'patches max severity flaws' (+10)\nAlso relevant: Vulnerabilities (6)\nTopics detected: Network Edge",
+        "secondary_categories": [
+            "Vulnerabilities"
+        ],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+        "source": "The Hacker News",
+        "published": "2026-12-09T07:04:21+00:00",
+        "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+        "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Security Updates with 4).\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "source": "The Hacker News",
+        "published": "2026-12-09T06:42:54+00:00",
+        "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 10).\nWhy: keywords in the headline; it leads Security Updates (10) by 0 points.\nKey evidence: Title: 'Patches' (+5); Summary: 'CVE-2026-142748' (+4); Summary: 'critical vulnerability' (+1)\nAlso relevant: Security Updates (10)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+        "source": "The Hacker News",
+        "published": "2026-12-09T06:22:36+00:00",
+        "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+        "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 11).\nWhy: keywords in the headline; it leads Security Updates (10) by 1 points.\nKey evidence: Title: 'Patches' (+5); Title: 'Exploit' (+5); Summary: 'vulnerabilities' (+1)\nAlso relevant: Security Updates (10)\nTopics detected: Microsoft",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+        "source": "The Hacker News",
+        "published": "2026-12-09T06:22:09+00:00",
+        "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+        "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; it leads Security Updates (4) by 7 points.\nKey evidence: Title: 'Patch' (+5); Title: 'CVSS' (+5); Summary: 'exploit' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+        "source": "The Hacker News",
+        "published": "2026-12-09T04:52:38+00:00",
+        "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+        "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "source": "Krebs on Security",
+        "published": "2026-12-09T00:42:14+00:00",
+        "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+        "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 11).\nWhy: keywords in the headline; it leads Security Updates (11) by 0 points.\nKey evidence: Title: 'Patches' (+5); Title: 'Zero-Day' (+5); Summary: 'exploiting' (+1)\nAlso relevant: Security Updates (11)\nTopics detected: Microsoft, Zero-Day",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "Microsoft",
+            "Zero-Day"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T22:56:57+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+        "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T22:26:09+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+        "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 1).\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T21:55:55+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+        "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+        "source": "Cisco Talos",
+        "published": "2026-12-08T21:47:53+00:00",
+        "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+        "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: keywords in the headline; it leads Security Updates (6) by 6 points.\nKey evidence: Title: 'Patch' (+5); Title: 'vulnerabilities' (+5); Summary: 'security update' (+1); Summary: 'exploited' (+1)\nAlso relevant: Security Updates (6)\nTopics detected: Microsoft",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+        "source": "BleepingComputer",
+        "published": "2026-12-08T20:55:48+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+        "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Supply Chain",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "Microsoft releases Windows 10 KB5134642 extended security update",
         "source": "BleepingComputer",
         "published": "2026-12-08T19:55:16+00:00",
@@ -267,6 +587,206 @@
         "secondary_categories": [],
         "tags": [
             "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must connect to a malicious server. The ZDI has assigned a CVSS rating of 3.1. The following CVEs are assigned: CVE-2026-135317.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-135317' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1221: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+        "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-121680.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-121680' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1220: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1220/",
+        "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-121680.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-121680' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1219: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-57479, CVE-2026-57478.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-57479' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1218: (0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1217: (0Day) DLR-RM Stable Baselines3 load_from_pkl Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1216: (0Day) DLR-RM Stable Baselines3 VecNormalize Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1215: (0Day) DLR-RM Stable Baselines3 json_to_data Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1214: (0Day) Microsoft Windows LNK File Handling NTLM Response Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1214/",
+        "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 7).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1213: (0Day) Microsoft Qlib Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1213/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1212: (0Day) Microsoft Qlib qrun Template Injection Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1212/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1211: (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1211/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1210: (0Day) Microsoft WinDbg Untrusted Pointer Dereference Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
+        "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Microsoft WinDbg. An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.1.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-08T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1209/",
+        "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware ESXi. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-123913.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-123913' (+4); Summary: 'exploit' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
         ],
         "confidence": "High"
     },
