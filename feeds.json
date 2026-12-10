@@ -1,5 +1,289 @@
 [
     {
+        "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+        "source": "BleepingComputer",
+        "published": "2026-12-10T08:40:20+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+        "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+        "source": "BleepingComputer",
+        "published": "2026-12-10T08:01:11+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+        "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-10T07:35:31+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+        "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 7).\nWhy: keywords in the headline; it leads Threat Actors (1) by 6 points.\nKey evidence: Title: 'exploited' (+5); Summary: 'vulnerability' (+1); Summary: 'patches' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+        "source": "The Hacker News",
+        "published": "2026-12-10T07:27:01+00:00",
+        "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+        "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 10).\nWhy: keywords in the headline; it leads Security Updates (10) by 0 points.\nKey evidence: Title: 'Patches' (+5); Summary: 'remote code execution' (+4); Summary: 'flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker ' (+1)\nAlso relevant: Security Updates (10)\nTopics detected: RCE",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+        "source": "The Hacker News",
+        "published": "2026-12-10T06:41:22+00:00",
+        "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+        "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; it leads Threat Actors (1) by 9 points.\nKey evidence: Title: 'Patch' (+5); Title: 'CVSS' (+5)\nTopics detected: Network Edge, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge",
+            "RCE"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+        "source": "The Hacker News",
+        "published": "2026-12-10T06:25:53+00:00",
+        "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+        "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 19).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploited' (+5); Title: 'Vulnerability' (+5); Summary: 'security vulnerabilities' (+4); Summary: 'CVE-2026-144435' (+4)\nTopics detected: AI/LLM, Network Edge, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Network Edge",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+        "source": "The Hacker News",
+        "published": "2026-12-10T06:20:08+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-131530' (+4); Summary: 'security flaw' (+1); Summary: 'vulnerability' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-10T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 31).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Command Injection' (+10); Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-136817' (+4)\nTopics detected: Network Edge, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-10T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140208.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140208' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-10T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140198.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140198' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-10T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140195' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-10T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140192' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+        "source": "Cisco Talos",
+        "published": "2026-12-10T00:22:19+00:00",
+        "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+        "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'CVE-2026-142748' (+10); Summary: 'remote code execution' (+4); Summary: 'vulnerabilities' (+1); Summary: 'patched' (+1)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T23:05:10+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 15).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'confirms Terraform cloud breach' (+10); Summary: 'security breach' (+4); Summary: 'unauthorized access' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-09T22:30:29+00:00",
+        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+        "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Title: 'Exploited' (+5); Summary: 'CVE-2026-142748' (+4); Summary: 'flaw in Microsoft IIS .NET Framework. Read the analysis and patching' (+1)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T20:57:15+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+        "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T20:11:08+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+        "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Microsoft, Phishing",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Microsoft",
+            "Phishing"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-09T17:40:58+00:00",
+        "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+        "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Critical Infrastructure"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+        "source": "The Hacker News",
+        "published": "2026-12-09T17:28:54+00:00",
+        "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+        "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (High confidence, score 20).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Russia-Linked' (+10); Title: 'Cyber Espionage Campaign' (+10)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T15:52:58+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+        "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 9).\nWhy: specific phrases in the summary only; it leads Data Breaches (1) by 8 points.\nKey evidence: Summary: 'CVE-2026-145705' (+4); Summary: 'remote code execution' (+4); Summary: 'vulnerability' (+1)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "Medium"
+    },
+    {
         "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
         "source": "BleepingComputer",
         "published": "2026-12-09T15:01:11+00:00",
@@ -10,6 +294,32 @@
         "secondary_categories": [],
         "tags": [
             "Phishing"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "source": "The Hacker News",
+        "published": "2026-12-09T14:54:01+00:00",
+        "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-136270' (+4); Summary: 'flaw in the GNU C Library (glibc) that has existed since November ' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+        "source": "The Hacker News",
+        "published": "2026-12-09T14:27:04+00:00",
+        "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+        "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
         ],
         "confidence": "Low"
     },
@@ -216,6 +526,300 @@
         "tags": [
             "Network Edge"
         ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140188.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140188' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1244/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140185.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140185' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140178.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140178' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1242/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140172.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140172' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1241: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1241/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140169.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140169' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1240/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140167.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140167' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1239/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140164.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140164' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1238/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140161.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140161' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1237: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140158.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140158' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1236: Adobe Acrobat Reader DC AGM  Matrix Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1236/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140157.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140157' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1235/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140154.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140154' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1234/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140151.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140151' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1233/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140149.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140149' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1232: Adobe Acrobat Reader DC JPEG Image Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1232/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140146.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140146' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1231: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140143.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140143' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1230: Adobe Acrobat Reader DC ACE Color Profile Handling Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1230/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140141.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140141' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1229: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1229/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140140.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140140' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1228/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140137.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140137' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1227: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140061.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-140061' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1226/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-138022.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-138022' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1225/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-138020.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-138020' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1224/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-138018.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-138018' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ZDI-26-1223: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-09T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1223/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Allegra. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 4.9. The following CVEs are assigned: CVE-2026-126959.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-126959' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
         "confidence": "Medium"
     },
     {
