@@ -1,5 +1,279 @@
 [
     {
+        "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T20:16:48+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'data breach' (+10); Summary: 'personal information' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T19:28:28+00:00",
+        "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+        "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-11T18:38:29+00:00",
+        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+        "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 .",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerabilities' (+5); Title: 'Exploited' (+5); Summary: 'CVE-2026-142748' (+4); Summary: 'patching' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Czech government shuts down IT systems to contain cyberattack",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T18:20:25+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+        "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Unpatched critical orjson Python library flaws allow code execution",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T17:48:35+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+        "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 2).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "FL Studio tells users 'please update' to fix code execution flaw",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T17:30:58+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+        "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 2).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T17:09:20+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+        "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+        "category": "Ransomware",
+        "category_reason": "Classified as Ransomware (Medium confidence, score 9).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'ransomware' (+5); Summary: 'ransomware gang' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "source": "The Hacker News",
+        "published": "2026-12-11T16:41:37+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: keywords in the headline; it leads Threat Actors (1) by 11 points.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-140097' (+4); Summary: 'flaw in Vite, a frontend build tool and development server, to ' (+1); Summary: 'vulnerability' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T15:01:11+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+        "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+        "source": "The Hacker News",
+        "published": "2026-12-11T13:37:18+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 8).\nWhy: specific phrases in the summary only; it leads Security Updates (4) by 4 points.\nKey evidence: Summary: 'CVE-2026-145705' (+4); Summary: 'patched' (+1); Summary: 'vulnerability' (+1); Summary: 'CVSS' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+        "source": "Krebs on Security",
+        "published": "2026-12-11T13:07:34+00:00",
+        "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+        "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Botnet' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+        "source": "The Hacker News",
+        "published": "2026-12-11T12:40:00+00:00",
+        "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+        "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+        "source": "The Hacker News",
+        "published": "2026-12-11T12:00:03+00:00",
+        "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+        "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Data Exposure' (+5)\nTopics detected: Supply Chain, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain",
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T10:58:58+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+        "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'hackers breached' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T09:34:17+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+        "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 8).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploited' (+5); Summary: 'patch' (+1); Summary: 'vulnerabilities' (+1); Summary: 'zero-day' (+1)\nTopics detected: AI/LLM, Network Edge, Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Network Edge",
+            "Zero-Day"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+        "source": "The Hacker News",
+        "published": "2026-12-11T09:19:37+00:00",
+        "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+        "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 12).\nWhy: keywords in the headline; it leads Threat Actors (9) by 3 points.\nKey evidence: Title: 'Exploited' (+5); Title: 'Patch' (+5); Summary: 'security flaw' (+1); Summary: 'zero-day' (+1)\nAlso relevant: Threat Actors (9)\nTopics detected: UNC6851, Network Edge, Microsoft, Zero-Day",
+        "secondary_categories": [
+            "Threat Actors"
+        ],
+        "tags": [
+            "UNC6851",
+            "Network Edge",
+            "Microsoft",
+            "Zero-Day"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Microsoft confirms Windows Hello issues after December updates",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T08:23:15+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+        "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (High confidence, score 11).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (1) by 10 points.\nKey evidence: Title: 'issues after December updates' (+10); Summary: 'security update' (+1)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+        "source": "The Hacker News",
+        "published": "2026-12-11T08:13:21+00:00",
+        "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+        "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+        "source": "The Hacker News",
+        "published": "2026-12-11T07:19:57+00:00",
+        "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+        "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Spyware' (+5)\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+        "source": "The Hacker News",
+        "published": "2026-12-11T07:06:30+00:00",
+        "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+        "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: a specific phrase in the headline; it leads Security Updates (10) by 5 points.\nKey evidence: Title: 'Authentication Bypass' (+10); Title: 'Patches' (+5)\nAlso relevant: Security Updates (10)\nTopics detected: AI/LLM, Network Edge, RCE",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "AI/LLM",
+            "Network Edge",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
         "source": "BleepingComputer",
         "published": "2026-12-11T07:04:46+00:00",
@@ -12,13 +286,42 @@
         "confidence": "Low"
     },
     {
-        "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+        "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+        "source": "The Hacker News",
+        "published": "2026-12-11T06:35:13+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+        "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Browser, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Browser",
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-11T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.0. The following CVEs are assigned: CVE-2026-149744.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-149744' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
         "source": "The Hacker News",
         "published": "2026-12-11T05:03:54+00:00",
         "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
         "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
         "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 27).\nWhy: a specific phrase in the headline; it leads Security Updates (11) by 16 points.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Patch' (+5); Title: 'Exploited' (+5); Summary: 'CVE-2026-105519' (+4)\nAlso relevant: Security Updates (11)\nTopics detected: Microsoft, RCE",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 26).\nWhy: keywords in the headline; it leads Security Updates (11) by 15 points.\nKey evidence: Title: 'Patch' (+5); Title: 'Exploited' (+5); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-105519' (+4)\nAlso relevant: Security Updates (11)\nTopics detected: Microsoft, RCE",
         "secondary_categories": [
             "Security Updates"
         ],
@@ -33,17 +336,16 @@
         "source": "Cisco Talos",
         "published": "2026-12-11T01:30:30+00:00",
         "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-        "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519 , affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately. It has also been added to the",
+        "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.",
         "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: a specific phrase in the headline; it leads Security Updates (10) by 7 points.\nKey evidence: Title: 'CVE-2026-105519' (+10); Summary: 'remote code execution' (+4); Summary: 'vulnerability' (+1); Summary: 'exploited' (+1)\nAlso relevant: Security Updates (10)\nTopics detected: Microsoft, RCE",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 10).\nWhy: a specific phrase in the headline; it leads Security Updates (10) by 0 points.\nKey evidence: Title: 'CVE-2026-105519' (+10)\nAlso relevant: Security Updates (10)\nTopics detected: Microsoft",
         "secondary_categories": [
             "Security Updates"
         ],
         "tags": [
-            "Microsoft",
-            "RCE"
+            "Microsoft"
         ],
-        "confidence": "High"
+        "confidence": "Low"
     },
     {
         "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
@@ -157,21 +459,6 @@
         "secondary_categories": [],
         "tags": [
             "Network Edge"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-12-10T18:07:29+00:00",
-        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-        "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Title: 'Exploited' (+5); Summary: 'CVE-2026-142748' (+4); Summary: 'flaw in Microsoft IIS .NET Framework. Read the analysis and patching' (+1)\nTopics detected: Microsoft, RCE",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft",
-            "RCE"
         ],
         "confidence": "High"
     },
@@ -9022,32 +9309,6 @@
         "tags": [
             "AI/LLM"
         ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Who Runs the Ransomware Group Qilin?",
-        "source": "Krebs on Security",
-        "published": "2026-11-11T18:06:01+00:00",
-        "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-        "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-        "category": "Ransomware",
-        "category_reason": "Classified as Ransomware (High confidence, score 15).\nWhy: a specific phrase in the headline; it leads Threat Actors (5) by 10 points.\nKey evidence: Title: 'Ransomware Group' (+10); Title: 'Qilin' (+5)\nAlso relevant: Threat Actors (5)",
-        "secondary_categories": [
-            "Threat Actors"
-        ],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "The XG Files: Falcon C2 Flying Under The (Browser) Radar",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-11-11T15:00:23+00:00",
-        "url": "https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/",
-        "summary": "We uncover Falcon C2, a browser-based threat framework targeting governments via malicious scripts, extensions, and the Antino implant. The post The XG Files: Falcon C2 Flying Under The (Browser) Radar appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
         "confidence": "Low"
     }
 ]
