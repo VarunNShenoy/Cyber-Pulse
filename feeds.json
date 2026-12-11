@@ -1,5 +1,34 @@
 [
     {
+        "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+        "source": "BleepingComputer",
+        "published": "2026-12-11T07:04:46+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+        "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Hackers reportedly breach' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+        "source": "The Hacker News",
+        "published": "2026-12-11T05:03:54+00:00",
+        "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+        "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 27).\nWhy: a specific phrase in the headline; it leads Security Updates (11) by 16 points.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Patch' (+5); Title: 'Exploited' (+5); Summary: 'CVE-2026-105519' (+4)\nAlso relevant: Security Updates (11)\nTopics detected: Microsoft, RCE",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "Microsoft",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "Microsoft Releases Update to Address CVE-2026-105519",
         "source": "Cisco Talos",
         "published": "2026-12-11T01:30:30+00:00",
