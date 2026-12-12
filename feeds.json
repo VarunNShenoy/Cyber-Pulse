@@ -1,5 +1,17 @@
 [
     {
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "source": "BleepingComputer",
+        "published": "2026-12-12T17:50:56+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Threat Actors (1) by 9 points.\nKey evidence: Title: 'breach exposes' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
         "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
         "source": "BleepingComputer",
         "published": "2026-12-12T15:16:54+00:00",
@@ -9355,17 +9367,5 @@
             "RCE"
         ],
         "confidence": "High"
-    },
-    {
-        "title": "Never be afraid to ask questions",
-        "source": "Cisco Talos",
-        "published": "2026-11-12T19:00:00+00:00",
-        "url": "https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/",
-        "summary": "Amy reflects on a formative college anthropology course that taught her the power of asking questions to bridge cultural gaps.",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
     }
 ]
