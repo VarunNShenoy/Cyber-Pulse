@@ -1,5 +1,17 @@
 [
     {
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "source": "BleepingComputer",
+        "published": "2026-12-13T15:26:13+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
         "source": "The Hacker News",
         "published": "2026-12-13T06:14:43+00:00",
@@ -8731,20 +8743,6 @@
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
         "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "ARTEX and beyond: AI-enabled penetration testing platforms",
-        "source": "Cisco Talos",
-        "published": "2026-11-13T20:57:13+00:00",
-        "url": "https://blog.talosintelligence.com/artex-and-beyond/",
-        "summary": "AI-enabled penetration testing and red team frameworks can automate and chain reconnaissance, vulnerability testing, and follow-on actions, lowering the skill threshold for attackers and accelerating intrusions when the tools are misused.",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
         "confidence": "Low"
     }
 ]
