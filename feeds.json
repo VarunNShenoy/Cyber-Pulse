@@ -1,12 +1,122 @@
 [
     {
+        "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-14T23:00:26+00:00",
+        "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+        "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+        "source": "BleepingComputer",
+        "published": "2026-12-14T21:56:54+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+        "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'backdoor' (+5)\nTopics detected: Supply Chain",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Official Windows Mailbird installer compromised to push malware",
+        "source": "BleepingComputer",
+        "published": "2026-12-14T20:59:49+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+        "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'malware' (+5)\nTopics detected: Supply Chain, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain",
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+        "source": "BleepingComputer",
+        "published": "2026-12-14T19:32:22+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+        "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 3).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+        "source": "The Hacker News",
+        "published": "2026-12-14T17:01:55+00:00",
+        "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+        "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+        "source": "The Hacker News",
+        "published": "2026-12-14T16:52:05+00:00",
+        "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+        "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
+        "category": "Ransomware",
+        "category_reason": "Classified as Ransomware (High confidence, score 14).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Akira' (+5); Title: 'Ransomware' (+5); Summary: 'ransomware group' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+        "source": "BleepingComputer",
+        "published": "2026-12-14T16:36:17+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+        "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+        "category": "Ransomware",
+        "category_reason": "Classified as Ransomware (High confidence, score 14).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Akira' (+5); Title: 'ransomware' (+5); Summary: 'ransomware gang' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+        "source": "The Hacker News",
+        "published": "2026-12-14T15:37:39+00:00",
+        "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+        "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Spyware' (+5); Summary: 'malicious code' (+1)\nTopics detected: AI/LLM, Mobile, Microsoft, Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Mobile",
+            "Microsoft",
+            "Zero-Day"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "Backup is now a security control: Building the 2027 MSP stack",
         "source": "BleepingComputer",
         "published": "2026-12-14T15:01:11+00:00",
         "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-        "summary": "[...]",
+        "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
         "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
+        "category_reason": "No category reached the minimum score of 5 (closest was Ransomware with 1).",
         "secondary_categories": [],
         "tags": [],
         "confidence": "Low"
