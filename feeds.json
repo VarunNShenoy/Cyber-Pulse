@@ -1,5 +1,266 @@
 [
     {
+        "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T18:15:05+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+        "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'remote code execution' (+4); Summary: 'vulnerability' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+        "source": "The Hacker News",
+        "published": "2026-12-16T17:00:55+00:00",
+        "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+        "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Backdoor' (+5); Summary: 'malware' (+1)\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+        "source": "The Hacker News",
+        "published": "2026-12-16T16:56:17+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+        "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Breach Julia Programming Language CI Systems, Steal' (+10)\nTopics detected: Supply Chain, Cloud",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain",
+            "Cloud"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T16:46:07+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+        "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T15:28:51+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploited' (+5); Summary: 'unauthenticated access' (+4); Summary: 'vulnerabilities' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+        "source": "The Hacker News",
+        "published": "2026-12-16T15:16:11+00:00",
+        "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+        "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Backdoor' (+5); Summary: 'malware' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T15:00:10+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+        "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 3).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T13:01:09+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+        "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+        "source": "The Hacker News",
+        "published": "2026-12-16T12:54:08+00:00",
+        "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Rebuild the planet",
+        "source": "The Hacker News",
+        "published": "2026-12-16T11:46:04+00:00",
+        "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+        "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+        "source": "The Hacker News",
+        "published": "2026-12-16T11:24:34+00:00",
+        "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+        "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 11).\nWhy: keywords in the headline; it leads Security Updates (10) by 1 points.\nKey evidence: Title: 'Patches' (+5); Summary: 'CVE-2026-151084' (+4); Summary: 'flaw in the Image::ExifTool library that could be exploited to ' (+1); Summary: 'vulnerability' (+1)\nAlso relevant: Security Updates (10)",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+        "source": "Cisco Talos",
+        "published": "2026-12-16T11:00:00+00:00",
+        "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+        "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft fixes Windows Hello issues caused by December updates",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T10:54:04+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+        "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'issues caused by December updates' (+10)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "source": "The Hacker News",
+        "published": "2026-12-16T10:24:02+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 17).\nWhy: keywords in the headline; it leads Security Updates (4) by 13 points.\nKey evidence: Title: 'Exploit' (+5); Title: 'CVSS' (+5); Summary: 'CVE-2026-120017' (+4); Summary: 'patched' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T09:34:00+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+        "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T08:29:14+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+        "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 9).\nWhy: keywords in the headline; it leads Ransomware (5) by 4 points.\nKey evidence: Title: 'exploiting' (+5); Summary: 'authentication bypass' (+4)\nAlso relevant: Ransomware (5)",
+        "secondary_categories": [
+            "Ransomware"
+        ],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T07:19:18+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+        "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses breach' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+        "source": "The Hacker News",
+        "published": "2026-12-16T07:14:09+00:00",
+        "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+        "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 4).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+        "source": "The Hacker News",
+        "published": "2026-12-16T06:26:32+00:00",
+        "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+        "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (Low confidence, score 5).\nWhy: specific phrases in the summary only; it leads Vulnerabilities (2) by 3 points.\nKey evidence: Summary: 'fixed the flaw' (+4); Summary: 'security update' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+        "source": "The Hacker News",
+        "published": "2026-12-16T05:46:48+00:00",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 16).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploited' (+5); Summary: 'CVE-2026-123903' (+4); Summary: 'improper authentication' (+4); Summary: 'Vulnerabilities' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
         "source": "Krebs on Security",
         "published": "2026-12-16T03:00:29+00:00",
@@ -63,6 +324,21 @@
         "source": "BleepingComputer",
         "published": "2026-12-15T16:18:25+00:00",
         "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+        "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft, Phishing",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft",
+            "Phishing"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-15T16:18:25+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
         "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
         "category": "Other",
         "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft, Phishing",
