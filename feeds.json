@@ -1,5 +1,59 @@
 [
     {
+        "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+        "source": "The Hacker News",
+        "published": "2026-12-17T08:01:26+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+        "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Hackers Breach' (+5)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+        "source": "The Hacker News",
+        "published": "2026-12-17T07:14:15+00:00",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+        "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploited' (+5); Summary: 'critical vulnerability' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "source": "The Hacker News",
+        "published": "2026-12-17T05:16:22+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 18).\nWhy: keywords in the headline; it leads Security Updates (4) by 14 points.\nKey evidence: Title: 'Exploit' (+5); Title: 'Patching' (+5); Summary: 'CVE-2026-142383' (+4); Summary: 'security flaw' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "source": "BleepingComputer",
+        "published": "2026-12-17T01:34:34+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+        "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 15).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (2) by 13 points.\nKey evidence: Title: 'confirms cyberattack' (+10); Summary: 'data breach' (+4); Summary: 'hackers compromised' (+1)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "The Future of OAuth Threats",
         "source": "Palo Alto Unit 42",
         "published": "2026-12-16T23:00:45+00:00",
