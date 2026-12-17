@@ -1,5 +1,111 @@
 [
     {
+        "title": "The Future of OAuth Threats",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-16T23:00:45+00:00",
+        "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+        "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T22:32:21+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+        "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Medium confidence, score 10).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (4) by 6 points.\nKey evidence: Title: 'discloses data breach' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Hostelworld data breach exposes guest bookings, contact details",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T21:37:40+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+        "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Medium confidence, score 10).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (4) by 6 points.\nKey evidence: Title: 'breach exposes' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Resy dining reservation service taken offline after security incident",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T20:46:03+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+        "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T20:42:34+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+        "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; it leads Malware (1) by 9 points.\nKey evidence: Title: 'exploit' (+5); Summary: 'authentication bypass' (+4); Summary: 'vulnerability' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+        "source": "The Hacker News",
+        "published": "2026-12-16T19:26:51+00:00",
+        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-145930' (+4); Summary: 'flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged ' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-16T19:04:36+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+        "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploited' (+5); Summary: 'remote code execution' (+4); Summary: 'vulnerability' (+1)\nTopics detected: Network Edge, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge",
+            "RCE"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "source": "The Hacker News",
+        "published": "2026-12-16T18:49:03+00:00",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 19).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploited' (+5); Title: 'CVSS' (+5); Title: 'Flaw in ASA and FTD Firewalls' (+5); Summary: 'CVE-2026-131524' (+4)\nTopics detected: Network Edge, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
         "source": "BleepingComputer",
         "published": "2026-12-16T18:15:05+00:00",
@@ -111,7 +217,7 @@
         "source": "The Hacker News",
         "published": "2026-12-16T12:54:08+00:00",
         "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-        "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+        "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
         "category": "Other",
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
@@ -9604,18 +9710,6 @@
         "tags": [
             "Supply Chain"
         ],
-        "confidence": "Low"
-    },
-    {
-        "title": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-11-16T23:00:55+00:00",
-        "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
-        "summary": "We uncover a Southeast Asian cyberespionage campaign deploying PerfectPioneer RAT, modular KUKURAT and stealth HTTP/3 C2 communication channels. The post QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
         "confidence": "Low"
     }
 ]
