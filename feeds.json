@@ -1,5 +1,43 @@
 [
     {
+        "title": "Booking.com warns of third-party breach exposing ID verification data",
+        "source": "BleepingComputer",
+        "published": "2026-12-17T20:19:23+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+        "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exposing ID verification data' (+5); Summary: 'data breach' (+4); Summary: 'personal information' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+        "source": "The Hacker News",
+        "published": "2026-12-17T19:48:21+00:00",
+        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+        "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Summary: 'flaw in the JSON.parse() function built into Node.js 26 lets a ' (+1); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Redis suffers security breach exposing customer database backups",
+        "source": "BleepingComputer",
+        "published": "2026-12-17T19:24:00+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'suffers security breach' (+10); Summary: 'unauthorized access' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
         "title": "Pour one out for our incident response friends",
         "source": "Cisco Talos",
         "published": "2026-12-17T19:00:00+00:00",
@@ -9,6 +47,20 @@
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
         "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+        "source": "The Hacker News",
+        "published": "2026-12-17T18:55:47+00:00",
+        "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+        "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
         "confidence": "Low"
     },
     {
@@ -390,6 +442,122 @@
             "RCE"
         ],
         "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+        "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149561.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-149561' (+4); Summary: 'exploit' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+        "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149560.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-149560' (+4); Summary: 'exploit' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+        "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149559.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-149559' (+4); Summary: 'exploit' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+        "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121878.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Authentication Bypass' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-121878' (+4); Summary: 'exploit' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132553.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-132553' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132552.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-132552' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132551.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-132551' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-76430.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-76430' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-17T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
+        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-126960.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-126960' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
     },
     {
         "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
@@ -10117,19 +10285,5 @@
             "RCE"
         ],
         "confidence": "High"
-    },
-    {
-        "title": "Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-11-17T20:43:14+00:00",
-        "url": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/",
-        "summary": "The OPTIMJACK supply chain attack demonstrates how a compromised vendor script can expose websites, highlighting the need for strict segmentation. The post Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Supply Chain",
-        "secondary_categories": [],
-        "tags": [
-            "Supply Chain"
-        ],
-        "confidence": "Low"
     }
 ]
