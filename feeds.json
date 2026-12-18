@@ -1,5 +1,83 @@
 [
     {
+        "title": "1password links November security breach to fake job interview",
+        "source": "BleepingComputer",
+        "published": "2026-12-18T08:13:51+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Malware (1) by 9 points.\nKey evidence: Title: 'security breach' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "source": "The Hacker News",
+        "published": "2026-12-18T06:04:58+00:00",
+        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Data Theft' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+        "source": "The Hacker News",
+        "published": "2026-12-18T06:00:54+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+        "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Exploit' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+        "source": "The Hacker News",
+        "published": "2026-12-18T05:21:43+00:00",
+        "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploited' (+5); Summary: 'arbitrary code execution' (+4); Summary: 'CVE-2026-138442' (+4); Summary: 'CVSS' (+1)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+        "source": "The Hacker News",
+        "published": "2026-12-18T05:21:26+00:00",
+        "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+        "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: keywords in the headline; it leads Security Updates (4) by 11 points.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-152654' (+4); Summary: 'authentication bypass' (+4); Summary: 'critical vulnerability' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+        "source": "The Hacker News",
+        "published": "2026-12-18T05:18:19+00:00",
+        "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+        "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Arbitrary Code Execution' (+10); Summary: 'security vulnerabilities' (+4); Summary: 'CVE-2026-149556' (+4); Summary: 'exploited' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "Booking.com warns of third-party breach exposing ID verification data",
         "source": "BleepingComputer",
         "published": "2026-12-17T20:19:23+00:00",
@@ -9877,413 +9955,6 @@
         "category_reason": "Classified as Threat Actors (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'North Korea-aligned' (+10)",
         "secondary_categories": [],
         "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1037: (0Day) (Pwn2Own) United Chargers Grizzl-E Smart 40A OCPP Backend Configuration Authentication Bypass Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1037/",
-        "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of United Chargers Grizzl-E Smart 40A EV chargers. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.6. The following CVEs are assigned: CVE-2026-131809.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Authentication Bypass' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-131809' (+4); Summary: 'exploit' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1036: (0Day) (Pwn2Own) United Chargers Grizzl-E Smart 40A Wi-Fi Configuration Server Missing Authentication Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1036/",
-        "summary": "This vulnerability allows network-adjacent attackers to modify Wi-Fi configuration on affected installations of United Chargers Grizzl-E Smart 40A EV chargers. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.3. The following CVEs are assigned: CVE-2026-131808.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-131808' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1035: (0Day) (Pwn2Own) United Chargers Grizzl-E Smart 40A Download of Code Without Integrity Check Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1035/",
-        "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of United Chargers Grizzl-E Smart 40A EV chargers. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-131810.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-131810' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1034: (0Day) (Pwn2Own) United Chargers Grizzl-E Smart 40A FTP URL Path Parsing Stack-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1034/",
-        "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of United Chargers Grizzl-E Smart 40A EV chargers. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-131812.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-131812' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1033: (0Day) (Pwn2Own) United Chargers Grizzl-E Smart 40A OCPP GetConfiguration Stack-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1033/",
-        "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of United Chargers Grizzl-E Smart 40A EV chargers. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-131807.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-131807' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1032: (0Day) (Pwn2Own) United Chargers Grizzl-E Smart 40A OCPP Backend Configuration Hard-Coded Credentials Authentication Bypass Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1032/",
-        "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of United Chargers Grizzl-E Smart 40A EV chargers. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.6. The following CVEs are assigned: CVE-2026-131811.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Authentication Bypass' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-131811' (+4); Summary: 'exploit' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1031: (0Day) LiteLLM MCP Command Injection Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1031/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136535.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 31).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Command Injection' (+10); Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-136535' (+4)\nTopics detected: AI/LLM, RCE",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1030: (0Day) G DATA Total Security TSNxGService Link Following Local Privilege Escalation Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1030/",
-        "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of G DATA Total Security. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-19776.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-19776' (+4); Summary: 'exploit' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1029: (0Day) G DATA Total Security AVKProxy Link Following Denial-of-Service Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1029/",
-        "summary": "This vulnerability allows local attackers to create a denial-of-service condition on affected installations of G DATA Total Security. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.1. The following CVEs are assigned: CVE-2026-19777.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-19777' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: DDoS",
-        "secondary_categories": [],
-        "tags": [
-            "DDoS"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1028: (0Day) G DATA Total Security Backup Service Uncontrolled Search Path Element Local Privilege Escalation Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1028/",
-        "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of G DATA Total Security. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.3. The following CVEs are assigned: CVE-2026-19779.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-19779' (+4); Summary: 'exploit' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1027: (0Day) Open Robotics RViz fillIndexBuffer Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1027/",
-        "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Open Robotics RViz. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-134052.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134052' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1026: (0Day) Open Robotics RViz XYZPCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1026/",
-        "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Open Robotics RViz. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-134051.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134051' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: DDoS",
-        "secondary_categories": [],
-        "tags": [
-            "DDoS"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1025: (0Day) Open Robotics RViz AxisColorPCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1025/",
-        "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Open Robotics RViz. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-134050.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134050' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: DDoS",
-        "secondary_categories": [],
-        "tags": [
-            "DDoS"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1024: (0Day) Open Robotics RViz RGBF32PCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1024/",
-        "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Open Robotics RViz. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-134049.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134049' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: DDoS",
-        "secondary_categories": [],
-        "tags": [
-            "DDoS"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1023: (0Day) Open Robotics RViz RGB8PCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1023/",
-        "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Open Robotics RViz. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-134048.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134048' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: DDoS",
-        "secondary_categories": [],
-        "tags": [
-            "DDoS"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1022: (0Day) Open Robotics RViz IntensityPCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1022/",
-        "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Open Robotics RViz. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-134047.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134047' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: DDoS",
-        "secondary_categories": [],
-        "tags": [
-            "DDoS"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1021: (0Day) Open Robotics RViz MapDisplay OccupancyGridUpdate Out-Of-Bounds Read Denial-of-Service Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1021/",
-        "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Open Robotics RViz. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-134046.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134046' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: DDoS",
-        "secondary_categories": [],
-        "tags": [
-            "DDoS"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1020: (0Day) Open Robotics RViz PointCloud2Display PointField Out-of-Bounds Read Denial-of-Service Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1020/",
-        "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Open Robotics RViz. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-134045.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134045' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: DDoS",
-        "secondary_categories": [],
-        "tags": [
-            "DDoS"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1019: (0Day) Open Robotics ROS 2 sros2 load_policy XML External Entity Processing Information Disclosure Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1019/",
-        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Open Robotics ROS 2. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 5.5. The following CVEs are assigned: CVE-2026-134044.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134044' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1018: (0Day) Krita TIF File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1018/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134043.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134043' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1017: (0Day) Krita HEIC File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1017/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134042.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134042' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1016: (0Day) Krita EXR File Parsing Integer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1016/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134041.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134041' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1015: (0Day) Krita HEIC File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1015/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134040.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134040' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1014: (0Day) Krita TIFF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1014/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134039.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134039' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1013: (0Day) Krita PSB File Parsing Integer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1013/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134038.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134038' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1012: (0Day) Krita ASL File Parsing Integer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1012/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134037.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134037' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1011: (0Day) Krita ABR File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1011/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134036.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134036' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1010: (0Day) Krita JC2 File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-11-18T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1010/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Krita. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134035.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134035' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-        "source": "Krebs on Security",
-        "published": "2026-11-18T02:52:04+00:00",
-        "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-        "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; it leads Vulnerabilities (2) by 4 points.\nKey evidence: Title: 'Malware' (+5); Summary: 'malicious software' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
-        "source": "Cisco Talos",
-        "published": "2026-11-18T01:53:03+00:00",
-        "url": "https://blog.talosintelligence.com/java4shell/",
-        "summary": "Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE).",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 20).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'CVE-2026-114938' (+10); Title: 'Critical vulnerability' (+5); Summary: 'remote code execution' (+4); Summary: 'CVSS' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
         "confidence": "High"
     }
 ]
