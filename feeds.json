@@ -1,5 +1,55 @@
 [
     {
+        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "source": "BleepingComputer",
+        "published": "2026-12-18T22:41:27+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+        "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Medium confidence, score 9).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exposes health data' (+5); Summary: 'data breach' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "FreshBooks takes accounting platform offline after security threat",
+        "source": "BleepingComputer",
+        "published": "2026-12-18T21:11:31+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "source": "BleepingComputer",
+        "published": "2026-12-18T20:12:09+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "source": "BleepingComputer",
+        "published": "2026-12-18T19:54:51+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 1).\nTopics detected: Browser",
+        "secondary_categories": [],
+        "tags": [
+            "Browser"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
         "source": "The Hacker News",
         "published": "2026-12-18T17:45:31+00:00",
@@ -200,6 +250,20 @@
         "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Exploit' (+5)",
         "secondary_categories": [],
         "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+        "source": "Zero Day Initiative",
+        "published": "2026-12-18T06:00:00+00:00",
+        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-138348.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-138348' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
         "confidence": "High"
     },
     {
