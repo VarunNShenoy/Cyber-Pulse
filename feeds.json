@@ -18,7 +18,7 @@
         "source": "BleepingComputer",
         "published": "2026-12-19T15:17:34+00:00",
         "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
         "category": "Other",
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
@@ -9957,32 +9957,6 @@
         "tags": [
             "Microsoft",
             "Zero-Day"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "The internet needs a nap (and you do, too)",
-        "source": "Cisco Talos",
-        "published": "2026-11-19T19:00:00+00:00",
-        "url": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/",
-        "summary": "Bill takes a break from the non-stop breaking news to promote prioritizing environmental awareness and team stability over reactive patching.",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories",
-        "source": "The Hacker News",
-        "published": "2026-11-19T18:47:58+00:00",
-        "url": "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html",
-        "summary": "The easiest way to fool someone is to give them something they already expect. A job offer. A message about a service outage. A familiar app. Nothing looks strange at first. And that's the problem. This week's stories show how ordinary things are being used to steal data, spread malware, and get people to hand over access. There's another shift worth watching. AI is making some attacks easier",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
         ],
         "confidence": "Low"
     }
