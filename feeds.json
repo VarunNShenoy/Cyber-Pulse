@@ -1,5 +1,17 @@
 [
     {
+        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+        "source": "BleepingComputer",
+        "published": "2026-12-20T15:26:44+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+        "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (High confidence, score 14).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Russian-backed' (+10); Summary: 'state-sponsored attack' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
         "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
         "source": "BleepingComputer",
         "published": "2026-12-19T15:26:32+00:00",
@@ -9820,115 +9832,5 @@
             "Phishing"
         ],
         "confidence": "Low"
-    },
-    {
-        "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-        "source": "The Hacker News",
-        "published": "2026-11-20T17:57:20+00:00",
-        "url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-        "summary": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 16).\nWhy: keywords in the headline; it leads Security Updates (10) by 6 points.\nKey evidence: Title: 'Patches' (+5); Summary: 'security vulnerabilities' (+4); Summary: 'CVE-2026-23871' (+4); Summary: 'exploited' (+1)\nAlso relevant: Security Updates (10)\nTopics detected: Mobile",
-        "secondary_categories": [
-            "Security Updates"
-        ],
-        "tags": [
-            "Mobile"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-        "source": "The Hacker News",
-        "published": "2026-11-20T16:58:16+00:00",
-        "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-        "summary": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an investigation into an NFC-relay banking Trojan. \"Bazuka is a full malware framework,",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Medium confidence, score 9).\nWhy: keywords in the headline; it leads Data Breaches (5) by 4 points.\nKey evidence: Title: 'Malware' (+5); Summary: 'banking Trojan' (+4)\nAlso relevant: Data Breaches (5)\nTopics detected: Bazuka, AI/LLM, Mobile, Credential Theft",
-        "secondary_categories": [
-            "Data Breaches"
-        ],
-        "tags": [
-            "Bazuka",
-            "AI/LLM",
-            "Mobile",
-            "Credential Theft"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
-        "source": "The Hacker News",
-        "published": "2026-11-20T12:20:00+00:00",
-        "url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-        "summary": "A flaw in KVM, the hypervisor built into the Linux kernel, let researchers read about 127 GB of a cloud server's memory from inside a virtual machine of their own on DigitalOcean. On a shared server, that memory can include other customers' virtual machines. The flaw, tracked as CVE-2026-99312, affects only hosts with AMD processors and nested virtualization enabled. Fixed kernels shipped",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'CVE-2026-99312' (+10); Summary: 'flaw in KVM, the hypervisor built into the Linux kernel, let ' (+1)\nTopics detected: Cloud",
-        "secondary_categories": [],
-        "tags": [
-            "Cloud"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "The Path to AI Autonomy in the SOC",
-        "source": "The Hacker News",
-        "published": "2026-11-20T12:00:00+00:00",
-        "url": "https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html",
-        "summary": "Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. In 12 months from now, 60% expect to be comfortable at that level. Overall, AI SOC was the highest ranking initiative for 2027. The pressure",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-        "source": "The Hacker News",
-        "published": "2026-11-20T10:38:22+00:00",
-        "url": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-        "summary": "SonicWall has urged all customers still running Generation 6 firewalls to retire and replace them immediately and stop exposing the devices on the internet edge, citing security risks fueled by AI-assisted attacks. \"Attackers now use automation and AI to find and exploit unsupported edge devices faster than ever,\" SonicWall said. \"We expect internet-facing Gen 6 firewalls to be actively",
-        "category": "Security Updates",
-        "category_reason": "Classified as Security Updates (Medium confidence, score 10).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (6) by 4 points.\nKey evidence: Title: 'Patches, Even for Critical Flaws' (+10)\nAlso relevant: Vulnerabilities (6)\nTopics detected: AI/LLM, Network Edge",
-        "secondary_categories": [
-            "Vulnerabilities"
-        ],
-        "tags": [
-            "AI/LLM",
-            "Network Edge"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-        "source": "The Hacker News",
-        "published": "2026-11-20T10:32:50+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-        "summary": "Threat actors have been observed exploiting a recently disclosed critical security flaw in Cisco Expressway to breach a Russian organization shortly after the public release of a proof-of-concept (PoC) exploit. The activity involves the exploitation of CVE-2026-76466 (CVSS score: 9.8), a vulnerability that could allow an unauthenticated, remote attacker with network access to a Cisco Expressway",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 14).\nWhy: keywords in the headline; it leads Threat Actors (1) by 13 points.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-76466' (+4); Summary: 'flaw in Cisco Expressway to breach a Russian organization shortly ' (+1); Summary: 'proof-of-concept' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
-        "source": "The Hacker News",
-        "published": "2026-11-20T09:38:15+00:00",
-        "url": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
-        "summary": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE-2026-123890 (CVSS score: 9.8), is a case of authentication bypass in the VMware Directory Service that could be exploited to gain unauthorized",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 21).\nWhy: keywords in the headline; it leads Threat Actors (18) by 3 points.\nKey evidence: Title: 'Exploit' (+5); Title: 'Zero-Day' (+5); Summary: 'CVE-2026-123890' (+4); Summary: 'authentication bypass' (+4)\nAlso relevant: Threat Actors (18)\nTopics detected: UNC5221, Network Edge, Zero-Day",
-        "secondary_categories": [
-            "Threat Actors"
-        ],
-        "tags": [
-            "UNC5221",
-            "Network Edge",
-            "Zero-Day"
-        ],
-        "confidence": "Medium"
     }
 ]
