@@ -9930,34 +9930,5 @@
             "Zero-Day"
         ],
         "confidence": "Medium"
-    },
-    {
-        "title": "ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs",
-        "source": "The Hacker News",
-        "published": "2026-11-20T07:11:39+00:00",
-        "url": "https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html",
-        "summary": "Threat actors have been observed using the ROMULUS ClickFix malware delivery platform to deliver a previously undocumented remote access trojan (RAT) that shares similarities with CNCMachineRMS. \"ROMULUS likely operates as a delivery service, distributing CNCMachineRMS and Legion Loader through separate chains while retaining ClickFix and signed binary sideloading techniques,\" Blackpoint",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: specific phrases in the summary only; it leads Threat Actors (1) by 4 points.\nKey evidence: Summary: 'remote access trojan' (+4); Summary: 'malware' (+1)\nTopics detected: Phishing",
-        "secondary_categories": [],
-        "tags": [
-            "Phishing"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-        "source": "The Hacker News",
-        "published": "2026-11-20T05:30:01+00:00",
-        "url": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-        "summary": "A newly disclosed unpatched zero-day technique called FastUnlock lets someone with physical access to a locked Windows computer start programs without signing in. Whoever uses it gets only a limited account, not administrator control of the machine. The method was posted yesterday by a researcher who uses the handles MSNightmare and Nightmare Eclipse, and the endpoint-security firm ThreatLocker",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: Microsoft, Zero-Day",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft",
-            "Zero-Day"
-        ],
-        "confidence": "Low"
     }
 ]
