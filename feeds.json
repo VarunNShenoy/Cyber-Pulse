@@ -1,5 +1,32 @@
 [
     {
+        "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+        "source": "The Hacker News",
+        "published": "2026-12-21T07:27:23+00:00",
+        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+        "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (High confidence, score 14).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'North Korea-Linked' (+10); Summary: 'UNC4899' (+4)\nTopics detected: UNC4899, Phishing",
+        "secondary_categories": [],
+        "tags": [
+            "UNC4899",
+            "Phishing"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "source": "BleepingComputer",
+        "published": "2026-12-21T03:53:54+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; it leads Threat Actors (1) by 9 points.\nKey evidence: Title: 'exploited' (+5); Summary: 'authentication bypass' (+4); Summary: 'vulnerability' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
         "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
         "source": "BleepingComputer",
         "published": "2026-12-20T15:26:44+00:00",
@@ -9775,47 +9802,6 @@
             "AI/LLM",
             "Zero-Day"
         ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
-        "source": "The Hacker News",
-        "published": "2026-11-21T08:49:20+00:00",
-        "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-        "summary": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is \"incomplete.\" The feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted messaging platform can detect an AI assistant attempting to read the Signal",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Mobile",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "Mobile"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-        "source": "The Hacker News",
-        "published": "2026-11-21T08:49:13+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities (KEV), citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-129448 (CVSS score: 9.8) - A deserialization of untrusted data vulnerability in",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-129448' (+4); Summary: 'Vulnerabilities' (+1); Summary: 'CVSS' (+1)\nTopics detected: Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-        "source": "Krebs on Security",
-        "published": "2026-11-21T00:36:39+00:00",
-        "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-        "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Ransomware with 2).",
-        "secondary_categories": [],
-        "tags": [],
         "confidence": "Low"
     }
 ]
