@@ -1,6 +1,121 @@
 [
     {
-        "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+        "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+        "source": "BleepingComputer",
+        "published": "2026-12-22T09:01:11+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+        "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'ShinyHunters' (+5)\nTopics detected: ShinyHunters",
+        "secondary_categories": [],
+        "tags": [
+            "ShinyHunters"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+        "source": "The Hacker News",
+        "published": "2026-12-22T07:33:08+00:00",
+        "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+        "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'ShinyHunters' (+5)\nTopics detected: ShinyHunters",
+        "secondary_categories": [],
+        "tags": [
+            "ShinyHunters"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "source": "The Hacker News",
+        "published": "2026-12-22T02:39:40+00:00",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 26).\nWhy: keywords in the headline; it leads Security Updates (10) by 16 points.\nKey evidence: Title: 'Patches' (+5); Title: 'Zero-Day' (+5); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-145459' (+4)\nAlso relevant: Security Updates (10)\nTopics detected: Mobile, Zero-Day",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "Mobile",
+            "Zero-Day"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+        "source": "The Hacker News",
+        "published": "2026-12-22T02:28:11+00:00",
+        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Data Breaches (1) by 9 points.\nKey evidence: Title: 'Storm-3429' (+10)\nTopics detected: STORM3429, AI/LLM, Cloud, Network Edge, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "STORM3429",
+            "AI/LLM",
+            "Cloud",
+            "Network Edge",
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+        "source": "The Hacker News",
+        "published": "2026-12-22T02:26:28+00:00",
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "source": "Krebs on Security",
+        "published": "2026-12-21T23:05:56+00:00",
+        "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+        "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (Medium confidence, score 9).\nWhy: keywords in the headline; it leads Data Breaches (1) by 8 points.\nKey evidence: Title: 'ShinyHunters' (+5); Summary: 'cybercrime gang' (+4)\nTopics detected: ShinyHunters",
+        "secondary_categories": [],
+        "tags": [
+            "ShinyHunters"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "source": "BleepingComputer",
+        "published": "2026-12-21T23:00:16+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 16).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'data breach' (+10); Title: 'exposes personal data' (+5); Summary: 'personal information' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-21T22:15:05+00:00",
+        "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+        "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
         "source": "BleepingComputer",
         "published": "2026-12-21T21:02:55+00:00",
         "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
@@ -154,7 +269,7 @@
         "confidence": "High"
     },
     {
-        "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
         "source": "The Hacker News",
         "published": "2026-12-21T12:29:54+00:00",
         "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
@@ -9975,36 +10090,6 @@
         "secondary_categories": [],
         "tags": [
             "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-        "source": "The Hacker News",
-        "published": "2026-11-22T05:06:55+00:00",
-        "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-        "summary": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. OpenRouter, a gateway that routes customers' AI requests to a pool of",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Prompt Theft' (+5)\nTopics detected: AI/LLM, Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "Network Edge"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-        "source": "The Hacker News",
-        "published": "2026-11-22T05:03:41+00:00",
-        "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-        "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling it directly. Security firm pwn.ai showed this week that ordinary upload,",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Security Updates with 4).\nTopics detected: AI/LLM, RCE",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "RCE"
         ],
         "confidence": "Low"
     }
