@@ -1,5 +1,221 @@
 [
     {
+        "title": "W3C resets all account passwords after hackers breach its systems",
+        "source": "BleepingComputer",
+        "published": "2026-12-23T18:33:14+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'hackers breach' (+5); Summary: 'security breach' (+4); Summary: 'exposed account credentials' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+        "source": "BleepingComputer",
+        "published": "2026-12-23T17:40:49+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+        "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 2).\nTopics detected: Supply Chain",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "source": "The Hacker News",
+        "published": "2026-12-23T16:50:51+00:00",
+        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+        "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; it leads Threat Actors (1) by 4 points.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "source": "The Hacker News",
+        "published": "2026-12-23T16:09:00+00:00",
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-155101' (+4); Summary: 'flaw in MongoDB Ops Manager lets an attacker without a login set the' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+        "source": "The Hacker News",
+        "published": "2026-12-23T15:43:25+00:00",
+        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+        "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (Medium confidence, score 10).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (6) by 4 points.\nKey evidence: Title: 'Patches Critical SQL Expressions Flaw' (+10)\nAlso relevant: Vulnerabilities (6)",
+        "secondary_categories": [
+            "Vulnerabilities"
+        ],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+        "source": "The Hacker News",
+        "published": "2026-12-23T15:29:06+00:00",
+        "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+        "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: AI/LLM, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-23T15:00:10+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; it leads Threat Actors (1) by 5 points.\nKey evidence: Title: 'exploited' (+5); Summary: 'vulnerabilities' (+1)\nTopics detected: AI/LLM, Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Network Edge"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Game marketplace itch.io discloses data breach affecting early users",
+        "source": "BleepingComputer",
+        "published": "2026-12-23T13:54:39+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+        "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 14).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses data breach' (+10); Summary: 'breach after hackers stole' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+        "source": "The Hacker News",
+        "published": "2026-12-23T12:56:04+00:00",
+        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+        "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+        "source": "The Hacker News",
+        "published": "2026-12-23T12:16:48+00:00",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'flaw in the TUN network driver that allows an unprivileged local ' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+        "source": "The Hacker News",
+        "published": "2026-12-23T12:09:21+00:00",
+        "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+        "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 15).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Stolen Credentials' (+5); Title: 'Unauthorized Access' (+5); Summary: 'Credentials exposed' (+4); Summary: 'exposed credentials' (+1)\nTopics detected: Credential Theft",
+        "secondary_categories": [],
+        "tags": [
+            "Credential Theft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Why Helpdesk Verification Has to Work Both Ways",
+        "source": "The Hacker News",
+        "published": "2026-12-23T11:43:04+00:00",
+        "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+        "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Phishing",
+        "secondary_categories": [],
+        "tags": [
+            "Phishing"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+        "source": "The Hacker News",
+        "published": "2026-12-23T11:41:17+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+        "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: Supply Chain, Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain",
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Financial services giant Voya discloses data breach affecting advisors",
+        "source": "BleepingComputer",
+        "published": "2026-12-23T10:40:05+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 15).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses data breach' (+10); Summary: 'breached its online portals and stole' (+4); Summary: 'personal information' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+        "source": "The Hacker News",
+        "published": "2026-12-23T10:00:46+00:00",
+        "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Stolen Credentials' (+5)\nTopics detected: Credential Theft",
+        "secondary_categories": [],
+        "tags": [
+            "Credential Theft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-23T09:34:17+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: keywords in the headline; it leads Threat Actors (1) by 11 points.\nKey evidence: Title: 'zero-day' (+5); Title: 'exploited' (+5); Summary: 'patch' (+1); Summary: 'vulnerability' (+1)\nTopics detected: AI/LLM, Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Zero-Day"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
         "source": "BleepingComputer",
         "published": "2026-12-23T08:30:49+00:00",
@@ -10193,141 +10409,5 @@
         "secondary_categories": [],
         "tags": [],
         "confidence": "High"
-    },
-    {
-        "title": "OpenRouter drops AI providers over leaked prompts and secrets",
-        "source": "BleepingComputer",
-        "published": "2026-11-23T20:00:20+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-        "summary": "OpenRouter removed three AI providers from its platform after discovering that they had violated their stated data-handling policies and exposed sensitive data. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'leaked prompts and secrets' (+5); Summary: 'sensitive data' (+1)\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
-        "source": "BleepingComputer",
-        "published": "2026-11-23T19:42:20+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-        "summary": "Microsoft is warning customers that a security vulnerability in Azure API Management (APIM) Classic tiers was exploited to steal stored API credentials, with Norwegian authorities linking the flaw to cyberattacks against energy companies. [...]",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploited' (+5); Summary: 'vulnerability' (+1)\nTopics detected: Cloud, Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Cloud",
-            "Microsoft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
-        "source": "BleepingComputer",
-        "published": "2026-11-23T18:38:40+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-        "summary": "LaLiga, Spain's top men's football league, disclosed a data breach that exposed personal information belonging to users of its services and those of some affiliated clubs. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'breach that exposed' (+4); Summary: 'personal information' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-        "source": "The Hacker News",
-        "published": "2026-11-23T17:45:15+00:00",
-        "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-        "summary": "The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints, while disguising it as network-monitoring software to establish covert remote access to compromised networks. The modified variant \"implements various tricks to hide itself from security tools,\"",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'China-aligned' (+4); Summary: 'threat actor' (+1)\nTopics detected: Webworm, Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "Webworm",
-            "Network Edge"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-        "source": "The Hacker News",
-        "published": "2026-11-23T15:10:48+00:00",
-        "url": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-        "summary": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's already open. This week's stories show how quickly a small opening can turn into a much bigger mess. One breach helps attackers reach another target. Tools people rely",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Zero-Day",
-        "secondary_categories": [],
-        "tags": [
-            "Zero-Day"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-        "source": "The Hacker News",
-        "published": "2026-11-23T13:22:20+00:00",
-        "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-        "summary": "A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code. The vulnerability, tracked as CVE-2026-134814 (CVSS score: 9.2 / 8.1), is a case of code injection impacting binary-parser versions prior to 2.3.1. \"Binary-parser before 2.3.1 contains a code injection vulnerability that allows",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 7).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-134814' (+4); Summary: 'security flaw' (+1); Summary: 'vulnerability' (+1); Summary: 'CVSS' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-        "source": "The Hacker News",
-        "published": "2026-11-23T12:41:04+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-        "summary": "Threat actors are exploiting a now-patched security flaw in ConnectWise ScreenConnect to target managed service provider (MSP) servers. The activity revolves around CVE-2026-84869 (CVSS score: 9.9), a critical ScreenConnect client flaw that allows a guest to transfer and execute a malicious payload on a connecting technician's host. \"On November 12, 2026, we observed one managed service",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: keywords in the headline; it leads Malware (4) by 8 points.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-84869' (+4); Summary: 'patched' (+1); Summary: 'flaw in ConnectWise ScreenConnect to target managed service provider' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-        "source": "The Hacker News",
-        "published": "2026-11-23T12:28:09+00:00",
-        "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-        "summary": "N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers. The bug, tracked as CVE-2026-134624, is a server-side request forgery (SSRF) flaw. It allowed a user with high-level API access to open connections to internal systems of the user's choosing on the",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 9).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134624' (+4)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-        "source": "The Hacker News",
-        "published": "2026-11-23T09:11:56+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-        "summary": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (\"Idunno.AntiCsrf.dll\") following the discovery of a critical vulnerability that has been exploited in the wild. The vulnerability, tracked as CVE-2026-131914, carries a CVSS score of 9.3 out of 10.0. The issue affects versions 0.9.1.0 and 0.9.1 Beta, and relates to an",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-131914' (+4); Summary: 'critical vulnerability' (+1); Summary: 'CVSS' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-        "source": "The Hacker News",
-        "published": "2026-11-23T09:04:08+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-        "summary": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a security notice updated today. The company identified and fixed the flaw on Friday and blocked the access the attacker used, so devices can no longer be infected through this route.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 9).\nWhy: keywords in the headline; it leads Malware (5) by 4 points.\nKey evidence: Title: 'Exploited' (+5); Summary: 'exploited a vulnerability' (+4)\nAlso relevant: Malware (5)\nTopics detected: Network Edge",
-        "secondary_categories": [
-            "Malware"
-        ],
-        "tags": [
-            "Network Edge"
-        ],
-        "confidence": "Medium"
     }
 ]
