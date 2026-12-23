@@ -1,5 +1,43 @@
 [
     {
+        "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-22T23:00:48+00:00",
+        "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+        "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "source": "BleepingComputer",
+        "published": "2026-12-22T22:32:06+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exposing 27.6 million records' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+        "source": "BleepingComputer",
+        "published": "2026-12-22T21:25:12+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Hackers breach' (+5)\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "German police investigate teen behind AI-built Prime Market drug platform",
         "source": "BleepingComputer",
         "published": "2026-12-22T18:50:58+00:00",
