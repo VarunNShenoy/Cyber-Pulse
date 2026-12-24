@@ -1,5 +1,127 @@
 [
     {
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "source": "The Hacker News",
+        "published": "2026-12-24T16:02:30+00:00",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; it leads Threat Actors (1) by 4 points.\nKey evidence: Summary: 'zero-day vulnerabilities' (+4); Summary: 'exploiting' (+1)\nTopics detected: AI/LLM, Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Zero-Day"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+        "source": "The Hacker News",
+        "published": "2026-12-24T14:09:37+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+        "source": "The Hacker News",
+        "published": "2026-12-24T14:06:20+00:00",
+        "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+        "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Botnet' (+5)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "source": "BleepingComputer",
+        "published": "2026-12-24T14:00:43+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 12).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'data breach' (+10); Summary: 'hackers breached' (+1); Summary: 'personal information' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-24T13:02:50+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 7).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'zero-day' (+5); Summary: 'exploit' (+1); Summary: 'vulnerabilities' (+1)\nTopics detected: AI/LLM, Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Zero-Day"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "source": "BleepingComputer",
+        "published": "2026-12-24T10:50:25+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "source": "BleepingComputer",
+        "published": "2026-12-24T09:49:51+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "source": "The Hacker News",
+        "published": "2026-12-24T09:24:19+00:00",
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "source": "The Hacker News",
+        "published": "2026-12-24T09:24:16+00:00",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 23).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Title: 'CVSS' (+5); Summary: 'security vulnerabilities' (+4); Summary: 'CVE-2026-107101' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
         "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
         "source": "The Hacker News",
         "published": "2026-12-24T06:32:03+00:00",
@@ -8596,241 +8718,6 @@
         "secondary_categories": [],
         "tags": [
             "Phishing"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Turnitin discloses cyberattack affecting customer-facing systems",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T18:59:52+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-        "summary": "Turnitin disclosed via a statement from its CEO, Chris Caren, that it recently detected unauthorized activity involving certain customer-facing systems. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses cyberattack' (+10); Summary: 'unauthorized activity' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "Radware discloses breach exposing customer cloud access keys",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T17:49:05+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-        "summary": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) management API that was left exposed online. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 15).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses breach' (+10); Title: 'exposing customer cloud access keys' (+5)\nTopics detected: Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-        "source": "The Hacker News",
-        "published": "2026-11-24T16:54:07+00:00",
-        "url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-        "summary": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the group's operations is a backdoor called KuboShell that uses the InterPlanetary File System (IPFS) for command-and-control (C2) and deploys Homa, a post-compromise framework that's a reimplementation of",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (High confidence, score 21).\nWhy: a specific phrase in the headline; it leads Malware (6) by 15 points.\nKey evidence: Title: 'Iran-Aligned' (+10); Title: 'Espionage Campaigns' (+10); Summary: 'cyber espionage' (+1)\nTopics detected: Volant Manticore, KuboShell, Critical Infrastructure",
-        "secondary_categories": [],
-        "tags": [
-            "Volant Manticore",
-            "KuboShell",
-            "Critical Infrastructure"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T16:30:19+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/",
-        "summary": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members. [...]",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (Medium confidence, score 10).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'ShinyHunters' (+5); Summary: 'extortion gang' (+4); Summary: 'leak site' (+1)\nTopics detected: ShinyHunters",
-        "secondary_categories": [],
-        "tags": [
-            "ShinyHunters"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "European Commission confirms data theft in EU Academy breach",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T16:22:44+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
-        "summary": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of users. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (Medium confidence, score 9).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'data theft' (+5); Summary: 'breached its EU Academy online learning hub and stole' (+4)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Hackers compromise Check Point Servers in 22 organizations",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T16:15:23+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
-        "summary": "Threat actors have exploited multiple vulnerabilities to compromise two dozen Check Point Security management servers in an ongoing campaign targeting 22 organizations. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; it leads Vulnerabilities (2) by 3 points.\nKey evidence: Title: 'Hackers compromise' (+5)\nTopics detected: Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Police disrupt 57 illegal streaming services with 7.3 million visits",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T15:10:10+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/",
-        "summary": "Law enforcement authorities from 11 countries have disrupted 57 illegal streaming services that operated hundreds of websites and drew over 7.3 million visits each year. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T15:01:11+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-        "summary": "AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime visibility, container hardening, and automated remediation can reduce vulnerability noise and improve software resilience. [...]",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'vulnerabilities' (+1)\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Recent Trends and Tactics of Agentic AI Attacks",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-11-24T15:00:19+00:00",
-        "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
-        "summary": "We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions, using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic AI Attacks appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "McDonald's Japan data breach exposes customer location information",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T14:09:37+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-        "summary": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'breach exposes' (+10)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T13:34:23+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-        "summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services. [...]",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 10).\nWhy: keywords in the headline; it leads Security Updates (4) by 6 points.\nKey evidence: Title: 'exploits' (+5); Summary: 'vulnerability exploitation' (+4); Summary: 'patches' (+1)\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-        "source": "The Hacker News",
-        "published": "2026-11-24T13:28:26+00:00",
-        "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-        "summary": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system. It resides in the VMware Directory Service (\"vmdir\"). \"A malicious actor with",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 13).\nWhy: keywords in the headline; it leads Security Updates (4) by 9 points.\nKey evidence: Title: 'Zero-Day' (+5); Summary: 'CVE-2026-123903' (+4); Summary: 'patches' (+1); Summary: 'vulnerabilities' (+1)\nTopics detected: Network Edge, Zero-Day",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge",
-            "Zero-Day"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-        "source": "The Hacker News",
-        "published": "2026-11-24T13:28:21+00:00",
-        "url": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-        "summary": "A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is characterized by the use of voice phishing (aka vishing) attacks to trick targets into entering credentials in phishing pages and approving",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (High confidence, score 23).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'ShinyHunters' (+5); Title: 'Vishing' (+5); Title: 'Leak Site' (+5); Summary: 'extortion crew' (+4)\nTopics detected: UNC053, ShinyHunters, Cloud, Phishing",
-        "secondary_categories": [],
-        "tags": [
-            "UNC053",
-            "ShinyHunters",
-            "Cloud",
-            "Phishing"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-        "source": "The Hacker News",
-        "published": "2026-11-24T12:42:09+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-        "summary": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it. In March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted malicious code that looked like it came from GitHub's official checkout tool. They even labeled it a",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Malware with 1).\nTopics detected: Supply Chain",
-        "secondary_categories": [],
-        "tags": [
-            "Supply Chain"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
-        "source": "The Hacker News",
-        "published": "2026-11-24T12:02:00+00:00",
-        "url": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-        "summary": "A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero researcher James Forshaw showed in a write-up published yesterday. The same loading behavior bypassed Oracle VirtualBox's process hardening on Windows hosts, tracked as CVE-2026-87268, and Windows code integrity, tracked",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 4).\nTopics detected: Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-        "source": "The Hacker News",
-        "published": "2026-11-24T12:01:54+00:00",
-        "url": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-        "summary": "What if your biggest SOC budget problem isn't how much you spend, but how much analyst time you lose? According to ANY.RUN's estimates, SOC teams could recover 450 analyst hours per 1,000 investigated alerts through faster threat analysis and IOC research. That's a significant opportunity as manual investigations, repeated checks, and unnecessary escalations continue to drain resources. As",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-        "source": "The Hacker News",
-        "published": "2026-11-24T10:44:49+00:00",
-        "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-        "summary": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the country, including energy companies Equinor and Skagerak Energi. \"An unknown actor has been actively looking for access tokens, secrets, and named values ​​in APIM,\" NSM said. \"It is still uncertain how",
-        "category": "Security Updates",
-        "category_reason": "Classified as Security Updates (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (1) by 9 points.\nKey evidence: Title: 'Fixes Azure API Management Classic Flaw' (+10)\nTopics detected: Cloud, Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Cloud",
-            "Microsoft"
         ],
         "confidence": "High"
     }
