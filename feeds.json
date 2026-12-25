@@ -1,5 +1,20 @@
 [
     {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "source": "BleepingComputer",
+        "published": "2026-12-24T20:35:45+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Threat Actors (1) by 9 points.\nKey evidence: Title: 'data breach' (+10)\nTopics detected: AI/LLM, Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Critical Infrastructure"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
         "source": "The Hacker News",
         "published": "2026-12-24T16:02:30+00:00",
@@ -8680,45 +8695,5 @@
         "secondary_categories": [],
         "tags": [],
         "confidence": "Low"
-    },
-    {
-        "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-11-24T23:00:14+00:00",
-        "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
-        "summary": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance. The post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42 .",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'CVE-2026-123633' (+10); Summary: 'patch' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "Rackspace shuts down Spot cloud platform after security breach",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T21:37:30+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
-        "summary": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate their services and download their data. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'security breach' (+10)\nTopics detected: Cloud",
-        "secondary_categories": [],
-        "tags": [
-            "Cloud"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "New Inception extortion gang launches large-scale vishing campaign",
-        "source": "BleepingComputer",
-        "published": "2026-11-24T20:21:20+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-        "summary": "A newly formed data extortion group named 'Inception' has been linked to a large-scale campaign that targets single sign-on (SSO) credentials of multiple global brands and firms. [...]",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (High confidence, score 15).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'extortion gang' (+10); Title: 'vishing' (+5)\nTopics detected: Phishing",
-        "secondary_categories": [],
-        "tags": [
-            "Phishing"
-        ],
-        "confidence": "High"
     }
 ]
