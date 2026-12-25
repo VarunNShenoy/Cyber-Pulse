@@ -1,5 +1,84 @@
 [
     {
+        "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+        "source": "The Hacker News",
+        "published": "2026-12-25T18:28:52+00:00",
+        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+        "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 1).\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+        "source": "The Hacker News",
+        "published": "2026-12-25T17:19:21+00:00",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+        "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Summary: 'patched' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "source": "The Hacker News",
+        "published": "2026-12-25T15:53:47+00:00",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+        "category": "Security Updates",
+        "category_reason": "Classified as Security Updates (High confidence, score 11).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (1) by 10 points.\nKey evidence: Title: 'Fixes Critical Pre-Auth RCE Flaw' (+10); Summary: 'security advisory' (+1)\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "source": "BleepingComputer",
+        "published": "2026-12-25T15:21:32+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; it leads Threat Actors (1) by 4 points.\nKey evidence: Title: 'backdoor' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "source": "The Hacker News",
+        "published": "2026-12-25T10:01:01+00:00",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+        "category": "Threat Actors",
+        "category_reason": "Classified as Threat Actors (Medium confidence, score 9).\nWhy: keywords in the headline; it leads Malware (1) by 8 points.\nKey evidence: Title: 'Lazarus' (+5); Summary: 'North Korea-linked' (+4)\nTopics detected: Lazarus, Browser",
+        "secondary_categories": [],
+        "tags": [
+            "Lazarus",
+            "Browser"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+        "source": "The Hacker News",
+        "published": "2026-12-25T09:15:38+00:00",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+        "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Patched' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
         "source": "The Hacker News",
         "published": "2026-12-25T06:53:34+00:00",
@@ -8553,126 +8632,6 @@
         "secondary_categories": [],
         "tags": [
             "Microsoft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
-        "source": "Cisco Talos",
-        "published": "2026-11-25T19:00:00+00:00",
-        "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
-        "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 1).",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-11-25T15:00:09+00:00",
-        "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
-        "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-        "source": "The Hacker News",
-        "published": "2026-11-25T12:48:54+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-        "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 13).\nWhy: keywords in the headline; it leads Security Updates (4) by 9 points.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-120705' (+4); Summary: 'patched' (+1); Summary: 'vulnerabilities' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-        "source": "The Hacker News",
-        "published": "2026-11-25T12:30:08+00:00",
-        "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-        "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 1).",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-        "source": "The Hacker News",
-        "published": "2026-11-25T11:51:48+00:00",
-        "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-        "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-        "source": "The Hacker News",
-        "published": "2026-11-25T11:23:26+00:00",
-        "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core. \"Drupal Core",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 16).\nWhy: keywords in the headline; it leads Security Updates (4) by 12 points.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-132165' (+4); Summary: 'remote code execution' (+4); Summary: 'Vulnerabilities' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "The Great Escape: Tradecraft insights from an agentic swarm",
-        "source": "Cisco Talos",
-        "published": "2026-11-25T11:00:00+00:00",
-        "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
-        "summary": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Securing Grandma's groceries with Pierre Cadieux",
-        "source": "Cisco Talos",
-        "published": "2026-11-25T11:00:00+00:00",
-        "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
-        "summary": "Pierre takes us back to his early days on help desks in the 90s, where learning to correlate logs between Windows and Unix systems sparked the curiosity that eventually led him to security.",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-        "source": "The Hacker News",
-        "published": "2026-11-25T10:43:07+00:00",
-        "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-        "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
         ],
         "confidence": "Low"
     }
