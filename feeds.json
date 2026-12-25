@@ -1,5 +1,43 @@
 [
     {
+        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "source": "The Hacker News",
+        "published": "2026-12-25T06:53:34+00:00",
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; it leads Security Updates (4) by 1 points.\nKey evidence: Summary: 'CVE-2026-114015' (+4); Summary: 'flaw in iOS let a nearby attacker pose as an iPhone's owner via ' (+1)\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+        "source": "The Hacker News",
+        "published": "2026-12-25T06:09:38+00:00",
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+        "source": "The Hacker News",
+        "published": "2026-12-25T05:46:28+00:00",
+        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Backdoor' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "Singapore healthcare data breach impacts 1.1 million people",
         "source": "BleepingComputer",
         "published": "2026-12-24T20:35:45+00:00",
@@ -8636,64 +8674,6 @@
         "tags": [
             "AI/LLM"
         ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-        "source": "The Hacker News",
-        "published": "2026-11-25T09:06:59+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-        "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 minutes of the first malicious request. Checks",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploited' (+5); Title: 'CVSS' (+5); Summary: 'patched' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-        "source": "The Hacker News",
-        "published": "2026-11-25T06:50:19+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-        "summary": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government,",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; it leads Threat Actors (1) by 4 points.\nKey evidence: Title: 'Hackers Compromise' (+5)\nTopics detected: AI/LLM, Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "Network Edge"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-        "source": "The Hacker News",
-        "published": "2026-11-25T06:37:06+00:00",
-        "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-        "summary": "Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to \"numerous waves of vishing attacks\" orchestrated by Com-affiliated threat actors since August 2026 that have led to data theft and extortion attempts. The attacks have targeted financial services, healthcare, and legal services located in the U.S., the U.K., and Australia. Other targets include construction,",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (Low confidence, score 6).\nWhy: keywords in the headline; it leads Data Breaches (5) by 1 points.\nKey evidence: Title: 'Vishing' (+5); Summary: 'threat actors' (+1)\nAlso relevant: Data Breaches (5)\nTopics detected: Critical Infrastructure, Phishing",
-        "secondary_categories": [
-            "Data Breaches"
-        ],
-        "tags": [
-            "Critical Infrastructure",
-            "Phishing"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-        "source": "The Hacker News",
-        "published": "2026-11-25T06:21:12+00:00",
-        "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-        "summary": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer's account. The WordPress plugins team has proactively detected and blocked the threat before it could be officially released. Visiting each plugin listing now",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 4).",
-        "secondary_categories": [],
-        "tags": [],
         "confidence": "Low"
     }
 ]
