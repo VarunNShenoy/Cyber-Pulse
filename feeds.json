@@ -1,5 +1,56 @@
 [
     {
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "source": "BleepingComputer",
+        "published": "2026-12-26T16:49:38+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Critical Infrastructure"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "source": "BleepingComputer",
+        "published": "2026-12-26T15:32:34+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 9).\nWhy: keywords in the headline; it leads Threat Actors (1) by 8 points.\nKey evidence: Title: 'exploit' (+5); Summary: 'exploited a vulnerability' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "source": "BleepingComputer",
+        "published": "2026-12-26T14:31:40+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "source": "The Hacker News",
+        "published": "2026-12-26T08:47:44+00:00",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exposes Card Data' (+5); Summary: 'unauthorized access' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
         "source": "The Hacker News",
         "published": "2026-12-26T06:46:11+00:00",
@@ -8535,92 +8586,6 @@
             "Supply Chain",
             "Browser"
         ],
-        "confidence": "Low"
-    },
-    {
-        "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-        "source": "BleepingComputer",
-        "published": "2026-11-26T17:58:42+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-        "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-        "source": "BleepingComputer",
-        "published": "2026-11-26T17:15:27+00:00",
-        "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-        "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Cloud, Phishing",
-        "secondary_categories": [],
-        "tags": [
-            "Cloud",
-            "Phishing"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-        "source": "BleepingComputer",
-        "published": "2026-11-26T15:23:28+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-        "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; it leads Vulnerabilities (2) by 4 points.\nKey evidence: Title: 'malware' (+5); Summary: 'infostealer' (+1)\nTopics detected: Browser, Zero-Day, Credential Theft",
-        "secondary_categories": [],
-        "tags": [
-            "Browser",
-            "Zero-Day",
-            "Credential Theft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-        "source": "The Hacker News",
-        "published": "2026-11-26T15:13:41+00:00",
-        "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-        "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (Medium confidence, score 11).\nWhy: a specific phrase in the headline; it leads Malware (5) by 6 points.\nKey evidence: Title: 'North Korea-Linked' (+10); Summary: 'threat actors' (+1)\nAlso relevant: Malware (5)",
-        "secondary_categories": [
-            "Malware"
-        ],
-        "tags": [],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-        "source": "The Hacker News",
-        "published": "2026-11-26T10:57:55+00:00",
-        "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-        "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user. How an",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Network Edge, Phishing",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge",
-            "Phishing"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-        "source": "The Hacker News",
-        "published": "2026-11-26T10:57:25+00:00",
-        "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-        "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 2).",
-        "secondary_categories": [],
-        "tags": [],
         "confidence": "Low"
     }
 ]
