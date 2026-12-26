@@ -1,5 +1,17 @@
 [
     {
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "source": "The Hacker News",
+        "published": "2026-12-26T06:46:11+00:00",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 6).\nWhy: keywords in the headline; it leads Threat Actors (1) by 5 points.\nKey evidence: Title: 'Credit Card Data' (+5); Summary: 'information stolen' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
         "source": "The Hacker News",
         "published": "2026-12-25T22:10:54+00:00",
@@ -8609,44 +8621,6 @@
         "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 2).",
         "secondary_categories": [],
         "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-        "source": "The Hacker News",
-        "published": "2026-11-26T07:02:34+00:00",
-        "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-        "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 12).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-136716' (+4); Summary: 'security flaw' (+1); Summary: 'exploited' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-        "source": "The Hacker News",
-        "published": "2026-11-26T06:44:46+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below - CVE-2026-133275 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 16).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Title: 'Vulnerabilities' (+5); Summary: 'CVE-2026-133275' (+4); Summary: 'CVSS' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-        "source": "The Hacker News",
-        "published": "2026-11-26T03:48:52+00:00",
-        "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-        "summary": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket security researcher Kush Pandya said in a technical write-up. \"In the versions we analyzed, building or running a",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft"
-        ],
         "confidence": "Low"
     }
 ]
