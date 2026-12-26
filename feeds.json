@@ -8557,35 +8557,5 @@
             "RCE"
         ],
         "confidence": "High"
-    },
-    {
-        "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-        "source": "BleepingComputer",
-        "published": "2026-11-26T21:06:22+00:00",
-        "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-        "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-        "category": "Security Updates",
-        "category_reason": "Classified as Security Updates (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'fixed a bug' (+10)\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-        "source": "The Hacker News",
-        "published": "2026-11-26T19:39:57+00:00",
-        "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-        "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Supply Chain, Browser",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "Supply Chain",
-            "Browser"
-        ],
-        "confidence": "Low"
     }
 ]
