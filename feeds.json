@@ -1,5 +1,31 @@
 [
     {
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "source": "BleepingComputer",
+        "published": "2026-12-27T16:40:59+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'breach exposes' (+10); Summary: 'personal information' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "source": "BleepingComputer",
+        "published": "2026-12-27T15:37:46+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'data breach' (+10); Summary: 'customer information' (+1)\nTopics detected: Critical Infrastructure",
+        "secondary_categories": [],
+        "tags": [
+            "Critical Infrastructure"
+        ],
+        "confidence": "High"
+    },
+    {
         "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
         "source": "BleepingComputer",
         "published": "2026-12-26T16:49:38+00:00",
@@ -8339,167 +8365,6 @@
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
         "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "New Boston Scientific data breach exposes personal, medical info",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T18:57:42+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-        "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'breach exposes' (+10)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T17:06:13+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-        "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 23).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'remote code execution' (+10); Title: 'zero-day' (+5); Title: 'PoC' (+5); Summary: 'vulnerability' (+1)\nTopics detected: Zero-Day, RCE",
-        "secondary_categories": [],
-        "tags": [
-            "Zero-Day",
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-        "source": "The Hacker News",
-        "published": "2026-11-27T16:36:11+00:00",
-        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-        "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Vietnam-Linked' (+10); Title: 'Espionage Campaign' (+10); Summary: 'hacking group' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T15:09:40+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-        "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 1).\nTopics detected: Cloud",
-        "secondary_categories": [],
-        "tags": [
-            "Cloud"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T15:00:10+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-        "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T14:22:06+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-        "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-        "source": "The Hacker News",
-        "published": "2026-11-27T11:49:34+00:00",
-        "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-        "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Malware with 4).\nTopics detected: Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Microsoft removes WSUS server role in Windows Server 2028",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T11:18:36+00:00",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-        "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-        "source": "The Hacker News",
-        "published": "2026-11-27T10:32:18+00:00",
-        "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-        "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Drupal warns of new site takeover flaw exploited in attacks",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T10:10:15+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-        "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploited' (+5); Summary: 'critical vulnerability' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "SAP confirms security incident after suspicious GitHub activity",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T09:56:36+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-        "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'confirms security incident' (+10)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-        "source": "The Hacker News",
-        "published": "2026-11-27T09:29:30+00:00",
-        "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-        "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: Supply Chain",
-        "secondary_categories": [],
-        "tags": [
-            "Supply Chain"
-        ],
         "confidence": "Low"
     }
 ]
