@@ -1,5 +1,69 @@
 [
     {
+        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+        "source": "The Hacker News",
+        "published": "2026-12-28T05:46:55+00:00",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "source": "The Hacker News",
+        "published": "2026-12-28T04:34:56+00:00",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Breached Mistral AI's Vibe Sandboxes, Exposure' (+10)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+        "source": "The Hacker News",
+        "published": "2026-12-28T04:16:20+00:00",
+        "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 2).\nTopics detected: RCE",
+        "secondary_categories": [],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+        "source": "The Hacker News",
+        "published": "2026-12-28T03:49:24+00:00",
+        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Summary: 'proof-of-concept' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+        "source": "The Hacker News",
+        "published": "2026-12-28T03:04:29+00:00",
+        "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; it leads Security Updates (4) by 1 points.\nKey evidence: Summary: 'CVE-2026-160591' (+4); Summary: 'Patch' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "Vodafone data breach exposes banking details of some UK customers",
         "source": "BleepingComputer",
         "published": "2026-12-27T16:40:59+00:00",
@@ -8342,17 +8406,5 @@
             "Microsoft"
         ],
         "confidence": "Low"
-    },
-    {
-        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-        "source": "The Hacker News",
-        "published": "2026-11-28T08:08:11+00:00",
-        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-        "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Hit by Cyber Attack' (+10)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
     }
 ]
