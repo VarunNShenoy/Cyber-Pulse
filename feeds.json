@@ -8354,17 +8354,5 @@
         "secondary_categories": [],
         "tags": [],
         "confidence": "High"
-    },
-    {
-        "title": "pCloud confirms password manager hack after suspicious login alerts",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T19:26:04+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-        "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
     }
 ]
