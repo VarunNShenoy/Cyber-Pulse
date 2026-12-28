@@ -1,5 +1,199 @@
 [
     {
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T22:51:08+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 2).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T21:37:41+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'confirms security breach' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T19:59:35+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 7).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'zero-day' (+5); Summary: 'exploiting' (+1); Summary: 'critical vulnerability' (+1)\nTopics detected: Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "Zero-Day"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+        "source": "The Hacker News",
+        "published": "2026-12-28T17:00:39+00:00",
+        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Mobile, Zero-Day",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Mobile",
+            "Zero-Day"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+        "source": "The Hacker News",
+        "published": "2026-12-28T16:27:40+00:00",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 1).\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+        "source": "The Hacker News",
+        "published": "2026-12-28T16:09:24+00:00",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Medium confidence, score 9).\nWhy: keywords in the headline; it leads Threat Actors (1) by 8 points.\nKey evidence: Title: 'Backdoor' (+5); Summary: 'credential stealer' (+4)\nTopics detected: AI/LLM, Supply Chain, Cloud",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Supply Chain",
+            "Cloud"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+        "source": "The Hacker News",
+        "published": "2026-12-28T16:04:50+00:00",
+        "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Medium confidence, score 8).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'malware campaign' (+4); Summary: 'remote access trojan' (+4)\nTopics detected: Supply Chain, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Supply Chain",
+            "Microsoft"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+        "source": "The Hacker News",
+        "published": "2026-12-28T15:47:05+00:00",
+        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+        "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T15:45:22+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 14).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses breach' (+10); Summary: 'security breach' (+4)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Anthropic removes Claude app system scanner after privacy backlash",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T15:23:54+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Abuse With RMMs: The Needle in a Haystack",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-28T15:00:14+00:00",
+        "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+        "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Malware with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft to disable Exchange Online basic auth by default in January",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T14:39:18+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft Teams now lets admins block custom file extensions",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T13:28:56+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T12:23:41+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'hit by cyberattack' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
         "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
         "source": "The Hacker News",
         "published": "2026-12-28T05:46:55+00:00",
@@ -8378,33 +8572,6 @@
         "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).",
         "secondary_categories": [],
         "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "College Board confirms data breach after unauthorized password changes",
-        "source": "BleepingComputer",
-        "published": "2026-11-28T17:45:59+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-        "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Threat Actors (1) by 9 points.\nKey evidence: Title: 'confirms data breach' (+10)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-        "source": "BleepingComputer",
-        "published": "2026-11-28T15:32:49+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-        "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Malware with 1).\nTopics detected: Critical Infrastructure, Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Critical Infrastructure",
-            "Microsoft"
-        ],
         "confidence": "Low"
     }
 ]
