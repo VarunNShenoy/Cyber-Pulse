@@ -1,5 +1,202 @@
 [
     {
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T20:36:45+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: keywords in the headline; it leads Security Updates (10) by 5 points.\nKey evidence: Title: 'patches' (+5); Title: 'exploited' (+5); Title: 'zero-day' (+5)\nAlso relevant: Security Updates (10)\nTopics detected: Zero-Day",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "Zero-Day"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T19:17:32+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 15).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploit' (+5); Title: 'flaw in ByteDance AI agent' (+5); Summary: 'CVE-2026-81735' (+4); Summary: 'critical vulnerability' (+1)\nTopics detected: AI/LLM, RCE",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "RCE"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T16:32:43+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "source": "The Hacker News",
+        "published": "2026-12-29T16:11:48+00:00",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; it leads Data Breaches (4) by 1 points.\nKey evidence: Summary: 'exploited a vulnerability' (+4); Summary: 'exploited' (+1)\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+        "source": "The Hacker News",
+        "published": "2026-12-29T16:11:45+00:00",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+        "source": "The Hacker News",
+        "published": "2026-12-29T16:07:53+00:00",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+        "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T15:00:16+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hidden Claude Code data collector used on less than 10% of users",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T14:43:10+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "source": "The Hacker News",
+        "published": "2026-12-29T12:46:39+00:00",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-157642' (+4); Summary: 'flaw in the Linux kernel can let traffic from the public IPv6 ' (+1); Summary: 'patched' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+        "source": "The Hacker News",
+        "published": "2026-12-29T12:31:15+00:00",
+        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+        "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 12).\nWhy: keywords in the headline; it leads Security Updates (10) by 2 points.\nKey evidence: Title: 'Patches' (+5); Summary: 'remote code execution' (+4); Summary: 'security flaw' (+1); Summary: 'exploited' (+1)\nAlso relevant: Security Updates (10)\nTopics detected: RCE",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "RCE"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T12:28:42+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'security breach' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "A Defensive Framework to Mitigate Agentic Attacks",
+        "source": "The Hacker News",
+        "published": "2026-12-29T12:15:11+00:00",
+        "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+        "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+        "source": "The Hacker News",
+        "published": "2026-12-29T12:03:05+00:00",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploiting' (+5); Summary: 'Vulnerabilities' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Microsoft Defender fails to block malicious sites on iPhones",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T10:56:50+00:00",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Mobile, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile",
+            "Microsoft"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
         "source": "BleepingComputer",
         "published": "2026-12-29T09:16:32+00:00",
@@ -8691,29 +8888,5 @@
             "Critical Infrastructure"
         ],
         "confidence": "Medium"
-    },
-    {
-        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-        "source": "BleepingComputer",
-        "published": "2026-11-29T15:16:42+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-        "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 19).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'suffers breach' (+10); Title: 'exposing 3.7 million customer records' (+5); Summary: 'data breach' (+4)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-        "source": "BleepingComputer",
-        "published": "2026-11-29T14:20:29+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-        "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 4).",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
     }
 ]
