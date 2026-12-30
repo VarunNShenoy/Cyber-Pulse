@@ -1,5 +1,79 @@
 [
     {
+        "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+        "source": "BleepingComputer",
+        "published": "2026-12-30T09:16:32+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+        "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+        "source": "BleepingComputer",
+        "published": "2026-12-30T08:14:11+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+        "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+        "source": "The Hacker News",
+        "published": "2026-12-30T07:57:59+00:00",
+        "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+        "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5); Summary: 'command-and-control' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+        "source": "The Hacker News",
+        "published": "2026-12-30T05:18:45+00:00",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploited' (+5); Summary: 'CVE-2020-15175' (+4); Summary: 'vulnerabilities' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+        "source": "The Hacker News",
+        "published": "2026-12-30T02:38:42+00:00",
+        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Breached via Public Syncope Demo, Exposing' (+10)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+        "source": "Krebs on Security",
+        "published": "2026-12-29T23:17:21+00:00",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "PaperCut patches seven flaws exploited in zero-day attacks",
         "source": "BleepingComputer",
         "published": "2026-12-29T20:36:45+00:00",
@@ -8845,48 +8919,5 @@
         "secondary_categories": [],
         "tags": [],
         "confidence": "High"
-    },
-    {
-        "title": "easyDNS data breach exposes customer personal info, AWS keys",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T08:53:56+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-        "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'breach exposes' (+10); Summary: 'personal information' (+1)\nTopics detected: Cloud",
-        "secondary_categories": [],
-        "tags": [
-            "Cloud"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-        "source": "The Hacker News",
-        "published": "2026-11-30T08:51:11+00:00",
-        "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-        "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: AI/LLM, Mobile",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "Mobile"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-        "source": "The Hacker News",
-        "published": "2026-11-30T05:46:07+00:00",
-        "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-        "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 8).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'CVE-2026-124286' (+4); Summary: 'security flaw' (+1); Summary: 'exploit' (+1); Summary: 'vulnerability' (+1)\nTopics detected: Critical Infrastructure",
-        "secondary_categories": [],
-        "tags": [
-            "Critical Infrastructure"
-        ],
-        "confidence": "Medium"
     }
 ]
