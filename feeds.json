@@ -1,5 +1,112 @@
 [
     {
+        "title": "Princess Cruises phishing emails use real customer booking data",
+        "source": "BleepingComputer",
+        "published": "2026-12-30T16:31:42+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+        "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Phishing",
+        "secondary_categories": [],
+        "tags": [
+            "Phishing"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+        "source": "BleepingComputer",
+        "published": "2026-12-30T15:26:18+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+        "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Malware with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "source": "The Hacker News",
+        "published": "2026-12-30T15:18:58+00:00",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 16).\nWhy: keywords in the headline; it leads Security Updates (4) by 12 points.\nKey evidence: Title: 'Exploits' (+5); Summary: 'authentication bypass' (+4); Summary: 'CVE-2026-19490' (+4); Summary: 'patched' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+        "source": "The Hacker News",
+        "published": "2026-12-30T15:07:26+00:00",
+        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+        "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (High confidence, score 27).\nWhy: a specific phrase in the headline; it leads Security Updates (10) by 17 points.\nKey evidence: Title: 'Authentication Bypass' (+10); Title: 'Patches' (+5); Title: 'Flaw in UniFi Routers, Gateways, and Firewalls' (+5); Summary: 'CVE-2026-162355' (+4)\nAlso relevant: Security Updates (10)\nTopics detected: Network Edge",
+        "secondary_categories": [
+            "Security Updates"
+        ],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Apache Software Foundation discloses breach, resets credentials",
+        "source": "BleepingComputer",
+        "published": "2026-12-30T13:58:29+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 14).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses breach' (+10); Summary: 'security breach' (+4)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "High"
+    },
+    {
+        "title": "Webinar: Why protecting passwords is no longer enough",
+        "source": "BleepingComputer",
+        "published": "2026-12-30T13:10:18+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+        "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+        "source": "BleepingComputer",
+        "published": "2026-12-30T12:51:52+00:00",
+        "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+        "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'privilege escalation' (+4); Summary: 'flaw in the GNU C Library (glibc) allows unprivileged local ' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+        "source": "The Hacker News",
+        "published": "2026-12-30T11:42:48+00:00",
+        "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+        "category": "Malware",
+        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'information stealer' (+4); Summary: 'malware' (+1)\nTopics detected: AI/LLM, Browser",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM",
+            "Browser"
+        ],
+        "confidence": "Low"
+    },
+    {
         "title": "Coinbase says Christmas Day hack didn't affect customer funds",
         "source": "BleepingComputer",
         "published": "2026-12-30T09:16:32+00:00",
@@ -8740,182 +8847,6 @@
         "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
         "category": "Data Breaches",
         "category_reason": "Classified as Data Breaches (High confidence, score 12).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'data breach' (+10); Summary: 'personal information' (+1); Summary: 'exposed in a data' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "High"
-    },
-    {
-        "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-        "source": "The Hacker News",
-        "published": "2026-11-30T17:53:41+00:00",
-        "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-        "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-        "source": "The Hacker News",
-        "published": "2026-11-30T16:38:52+00:00",
-        "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-        "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Botnet' (+5)\nTopics detected: Mobile",
-        "secondary_categories": [],
-        "tags": [
-            "Mobile"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T16:20:14+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-        "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 9).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'exploit' (+5); Summary: 'CVE-2026-125812' (+4)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Medium"
-    },
-    {
-        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-        "source": "The Hacker News",
-        "published": "2026-11-30T16:02:56+00:00",
-        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-        "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Breach Exposes' (+10)\nTopics detected: Cloud",
-        "secondary_categories": [],
-        "tags": [
-            "Cloud"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-        "source": "The Hacker News",
-        "published": "2026-11-30T15:16:38+00:00",
-        "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-        "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; it leads Vulnerabilities (5) by 0 points.\nKey evidence: Title: 'Backdoor' (+5)\nAlso relevant: Vulnerabilities (5)\nTopics detected: Mobile",
-        "secondary_categories": [
-            "Vulnerabilities"
-        ],
-        "tags": [
-            "Mobile"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "AI agents can cut security corners—and you wouldn’t even notice",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T15:01:11+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-        "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T13:08:08+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-        "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T12:39:54+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-        "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Data Breaches with 1).\nTopics detected: AI/LLM, Credential Theft",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "Credential Theft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-        "source": "The Hacker News",
-        "published": "2026-11-30T12:23:02+00:00",
-        "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-        "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-        "source": "The Hacker News",
-        "published": "2026-11-30T12:04:14+00:00",
-        "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-        "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
-        "category": "Threat Actors",
-        "category_reason": "Classified as Threat Actors (Low confidence, score 5).\nWhy: specific phrases in the summary only; no other category matched.\nKey evidence: Summary: 'China-based' (+4); Summary: 'threat actors' (+1)\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Com group leader gets 14.5 years for blackmailing young girls",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T11:24:10+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-        "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 4).",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-        "source": "The Hacker News",
-        "published": "2026-11-30T10:43:14+00:00",
-        "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-        "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 4).\nTopics detected: Supply Chain, RCE",
-        "secondary_categories": [],
-        "tags": [
-            "Supply Chain",
-            "RCE"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "RuneScape dev discloses breach, warns players to change passwords",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T10:10:14+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-        "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (High confidence, score 11).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'discloses breach' (+10); Summary: 'attackers stole their data after breaching' (+1)",
         "secondary_categories": [],
         "tags": [],
         "confidence": "High"
