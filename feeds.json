@@ -1,5 +1,127 @@
 [
     {
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "source": "The Hacker News",
+        "published": "2026-12-31T08:51:31+00:00",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "source": "The Hacker News",
+        "published": "2026-12-31T08:48:35+00:00",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploited' (+5); Summary: 'CVE-2026-107101' (+4); Summary: 'Vulnerabilities' (+1); Summary: 'CVSS' (+1)\nTopics detected: Network Edge",
+        "secondary_categories": [],
+        "tags": [
+            "Network Edge"
+        ],
+        "confidence": "Medium"
+    },
+    {
+        "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+        "source": "The Hacker News",
+        "published": "2026-12-31T08:34:19+00:00",
+        "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+        "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: Mobile",
+        "secondary_categories": [],
+        "tags": [
+            "Mobile"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Vim flaw lets a crafted text file run commands when opened",
+        "source": "BleepingComputer",
+        "published": "2026-12-31T08:15:23+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+        "category": "Other",
+        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "source": "The Hacker News",
+        "published": "2026-12-31T02:17:50+00:00",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "source": "The Hacker News",
+        "published": "2026-12-31T01:18:44+00:00",
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+        "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Hackers Stole Customer Data After Compromising' (+5)\nTopics detected: Phishing",
+        "secondary_categories": [],
+        "tags": [
+            "Phishing"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+        "source": "The Hacker News",
+        "published": "2026-12-31T01:14:13+00:00",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+        "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "source": "BleepingComputer",
+        "published": "2026-12-30T22:47:28+00:00",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
+        "secondary_categories": [],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Low"
+    },
+    {
+        "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+        "source": "Palo Alto Unit 42",
+        "published": "2026-12-30T21:00:43+00:00",
+        "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+        "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
+        "category": "Other",
+        "category_reason": "No category-specific indicators were found.",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
         "title": "Princess Cruises phishing emails use real customer booking data",
         "source": "BleepingComputer",
         "published": "2026-12-30T16:31:42+00:00",
@@ -8578,265 +8700,6 @@
         "tags": [
             "AI/LLM"
         ],
-        "confidence": "Low"
-    },
-    {
-        "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-        "source": "The Hacker News",
-        "published": "2026-12-01T09:37:01+00:00",
-        "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-        "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Spyware' (+5); Summary: 'malware' (+1)\nTopics detected: Microsoft, Phishing",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft",
-            "Phishing"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-        "source": "The Hacker News",
-        "published": "2026-12-01T07:38:25+00:00",
-        "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-        "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-        "source": "BleepingComputer",
-        "published": "2026-12-01T07:00:00+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-        "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-        "source": "The Hacker News",
-        "published": "2026-12-01T06:26:48+00:00",
-        "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-        "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (Low confidence, score 6).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Hackers Breach' (+5); Summary: 'unauthorized activity' (+1)\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-        "source": "The Hacker News",
-        "published": "2026-12-01T06:20:22+00:00",
-        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-        "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 19).\nWhy: a specific phrase in the headline; it leads Security Updates (4) by 15 points.\nKey evidence: Title: 'Remote Code Execution' (+10); Summary: 'CVE-2026-125812' (+4); Summary: 'exploiting' (+1); Summary: 'patched' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1167: Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-12-01T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1167/",
-        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-134858.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134858' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)",
-        "secondary_categories": [],
-        "tags": [],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-12-01T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1166/",
-        "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.3. The following CVEs are assigned: CVE-2026-114849.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Vulnerability' (+5); Summary: 'CVE-2026-114849' (+4); Summary: 'exploit' (+1); Summary: 'CVSS' (+1)\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "ZDI-26-1165: (Pwn2Own) Microsoft Windows win32kfull Heap-based Buffer Overflow Local Privilege Escalation Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-12-01T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
-        "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Microsoft Windows. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-50489.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Privilege Escalation' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-50489' (+4); Summary: 'exploit' (+1)\nTopics detected: Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1164: Foxit PDF Reader PDF File Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-12-01T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-130472.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-130472' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1163: GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-12-01T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134008.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-134008' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1162: AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-12-01T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1162/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-127280.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-127280' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1161: Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-12-01T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1161/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-88913.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-88913' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "ZDI-26-1160: Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-        "source": "Zero Day Initiative",
-        "published": "2026-12-01T06:00:00+00:00",
-        "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1160/",
-        "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-88911.",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (High confidence, score 21).\nWhy: a specific phrase in the headline; no other category matched.\nKey evidence: Title: 'Remote Code Execution' (+10); Title: 'Vulnerability' (+5); Summary: 'CVE-2026-88911' (+4); Summary: 'exploit' (+1)\nTopics detected: RCE",
-        "secondary_categories": [],
-        "tags": [
-            "RCE"
-        ],
-        "confidence": "High"
-    },
-    {
-        "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-        "source": "The Hacker News",
-        "published": "2026-12-01T05:27:31+00:00",
-        "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-        "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-        "source": "The Hacker News",
-        "published": "2026-12-01T05:10:24+00:00",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
-        "category": "Vulnerabilities",
-        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 11).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exploit' (+5); Summary: 'CVE-2026-61500' (+4); Summary: 'Vulnerabilities' (+1); Summary: 'CVSS' (+1)\nTopics detected: Network Edge",
-        "secondary_categories": [],
-        "tags": [
-            "Network Edge"
-        ],
-        "confidence": "Medium"
-    },
-    {
-        "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-        "source": "The Hacker News",
-        "published": "2026-12-01T02:29:47+00:00",
-        "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-        "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T23:16:29+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-        "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Mobile",
-        "secondary_categories": [],
-        "tags": [
-            "Mobile"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-11-30T22:00:04+00:00",
-        "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-        "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Threat Actors with 4).\nTopics detected: Critical Infrastructure",
-        "secondary_categories": [],
-        "tags": [
-            "Critical Infrastructure"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Turnitin confirms student data exposed in education platform breach",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T21:26:26+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-        "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-        "category": "Data Breaches",
-        "category_reason": "Classified as Data Breaches (Low confidence, score 6).\nWhy: keywords in the headline; it leads Threat Actors (1) by 5 points.\nKey evidence: Title: 'data exposed' (+5); Summary: 'unauthorized access' (+1)",
-        "secondary_categories": [],
-        "tags": [],
         "confidence": "Low"
     }
 ]
