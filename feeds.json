@@ -1,5 +1,60 @@
 [
     {
+        "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "source": "The Hacker News",
+        "published": "2027-01-01T07:02:29+00:00",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (High confidence, score 10).\nWhy: a specific phrase in the headline; it leads Vulnerabilities (2) by 8 points.\nKey evidence: Title: 'Confirms Admin Console Breach' (+10)\nTopics detected: Cloud, Microsoft",
+        "secondary_categories": [],
+        "tags": [
+            "Cloud",
+            "Microsoft"
+        ],
+        "confidence": "High"
+    },
+    {
+        "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+        "source": "The Hacker News",
+        "published": "2027-01-01T06:54:38+00:00",
+        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Exposes Customer Records and May Have Compromised API Keys' (+5)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Low"
+    },
+    {
+        "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+        "source": "The Hacker News",
+        "published": "2027-01-01T05:47:13+00:00",
+        "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+        "category": "Vulnerabilities",
+        "category_reason": "Classified as Vulnerabilities (Medium confidence, score 9).\nWhy: keywords in the headline; it leads Security Updates (4) by 5 points.\nKey evidence: Title: 'Patch' (+5); Summary: 'exploiting' (+1); Summary: 'flaw in the HaloPSA platform. The agency, on Thursday, added CVE-' (+1); Summary: 'CVSS' (+1)",
+        "secondary_categories": [],
+        "tags": [],
+        "confidence": "Medium"
+    },
+    {
+        "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+        "source": "The Hacker News",
+        "published": "2027-01-01T02:03:26+00:00",
+        "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+        "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+        "category": "Data Breaches",
+        "category_reason": "Classified as Data Breaches (Medium confidence, score 10).\nWhy: a specific phrase in the headline; it leads Ransomware (5) by 5 points.\nKey evidence: Title: 'Data Breach' (+10)\nAlso relevant: Ransomware (5)\nTopics detected: AI/LLM",
+        "secondary_categories": [
+            "Ransomware"
+        ],
+        "tags": [
+            "AI/LLM"
+        ],
+        "confidence": "Medium"
+    },
+    {
         "title": "Virginia declares state of emergency over escalating AI cyberattacks",
         "source": "BleepingComputer",
         "published": "2026-12-31T20:56:54+00:00",
@@ -8457,106 +8512,6 @@
         "category_reason": "No category-specific indicators were found.",
         "secondary_categories": [],
         "tags": [],
-        "confidence": "Low"
-    },
-    {
-        "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-        "source": "The Hacker News",
-        "published": "2026-12-02T09:26:17+00:00",
-        "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-        "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and the beginning of October 2026, according to Slovak cybersecurity",
-        "category": "Malware",
-        "category_reason": "Classified as Malware (Low confidence, score 5).\nWhy: keywords in the headline; no other category matched.\nKey evidence: Title: 'Malware' (+5)\nTopics detected: Mobile",
-        "secondary_categories": [],
-        "tags": [
-            "Mobile"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Google upgrades Android security and scam protection features",
-        "source": "BleepingComputer",
-        "published": "2026-12-02T08:54:02+00:00",
-        "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-        "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: Mobile, Phishing",
-        "secondary_categories": [],
-        "tags": [
-            "Mobile",
-            "Phishing"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-        "source": "The Hacker News",
-        "published": "2026-12-02T06:22:12+00:00",
-        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-        "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM, Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM",
-            "Microsoft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-12-01T23:00:43+00:00",
-        "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-        "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: Microsoft",
-        "secondary_categories": [],
-        "tags": [
-            "Microsoft"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-        "source": "BleepingComputer",
-        "published": "2026-12-01T21:59:05+00:00",
-        "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-        "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-        "category": "Other",
-        "category_reason": "No category reached the minimum score of 5 (closest was Vulnerabilities with 1).\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "A Tipping Point: Incident Response and  This Moment in Cybersecurity",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-12-01T21:45:59+00:00",
-        "url": "https://unit42.paloaltonetworks.com/black-october/",
-        "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post A Tipping Point: Incident Response and This Moment in Cybersecurity appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
-        "confidence": "Low"
-    },
-    {
-        "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-        "source": "Palo Alto Unit 42",
-        "published": "2026-12-01T21:45:59+00:00",
-        "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-        "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42 .",
-        "category": "Other",
-        "category_reason": "No category-specific indicators were found.\nTopics detected: AI/LLM",
-        "secondary_categories": [],
-        "tags": [
-            "AI/LLM"
-        ],
         "confidence": "Low"
     }
 ]
